@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: Please cite the paper and the data sets listed in README.md when using this material.
+title: Gravity-aware attention for martial arts movement assessment
+type: software
+version: 1.0.0
+license: MIT
+repository-code: https://github.com/zknu20211082/gravity-aware-martial-arts
+authors:
+  - given-names: Yansen
+    family-names: Li
+    affiliation: Zhoukou Normal University
+  - given-names: Yafeng
+    family-names: Kang
+    affiliation: Xingzhi College, Zhejiang Normal University
+  - given-names: Chenggen
+    family-names: Peng
+    affiliation: Hunan Agricultural University
+  - given-names: Jie
+    family-names: Ning
+    affiliation: Zhoukou Normal University
+  - given-names: Pengchao
+    family-names: Li
+    affiliation: Zhoukou Normal University
+  - given-names: Yajun
+    family-names: Zhou
+    affiliation: Guizhou Institute of Technology

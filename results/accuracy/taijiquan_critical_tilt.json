@@ -1,0 +1,27 @@
+{
+ "ours": {
+  "critical_tilt": 0.0,
+  "lo": 0.0,
+  "hi": 0.0
+ },
+ "ours_tiltaug": {
+  "critical_tilt": 0.0,
+  "lo": 0.0,
+  "hi": 0.0
+ },
+ "B3": {
+  "critical_tilt": 0.0,
+  "lo": 0.0,
+  "hi": 0.0
+ },
+ "B6": {
+  "critical_tilt": 0.654597571261364,
+  "lo": 0.0,
+  "hi": 9.026843342388759
+ },
+ "B0c": {
+  "critical_tilt": 0.0,
+  "lo": 0.0,
+  "hi": 0.0
+ }
+}

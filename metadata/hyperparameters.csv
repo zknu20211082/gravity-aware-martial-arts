@@ -1,0 +1,187 @@
+dataset,method,fold,test_participants,layers,learning_rate
+taijiquan,B1,0,P01,3,0.001
+taijiquan,B1,1,P02,3,0.001
+taijiquan,B1,2,P03,2,0.001
+taijiquan,B1,3,P04,2,0.001
+taijiquan,B1,4,P05,3,0.001
+taijiquan,B1,5,P06,3,0.003
+taijiquan,B1,6,P07,2,0.001
+taijiquan,B1,7,P08,3,0.003
+taijiquan,B1,8,P09,3,0.003
+taijiquan,B1,9,P10,3,0.003
+taijiquan,B1,10,P11,2,0.001
+taijiquan,B1,11,P12,2,0.003
+taijiquan,B2,0,P01,2,0.003
+taijiquan,B2,1,P02,3,0.003
+taijiquan,B2,2,P03,2,0.001
+taijiquan,B2,3,P04,3,0.003
+taijiquan,B2,4,P05,3,0.001
+taijiquan,B2,5,P06,2,0.003
+taijiquan,B2,6,P07,2,0.001
+taijiquan,B2,7,P08,2,0.003
+taijiquan,B2,8,P09,3,0.001
+taijiquan,B2,9,P10,3,0.003
+taijiquan,B2,10,P11,3,0.003
+taijiquan,B2,11,P12,2,0.003
+taijiquan,B3,0,P01,2,0.001
+taijiquan,B3,1,P02,3,0.001
+taijiquan,B3,2,P03,3,0.001
+taijiquan,B3,3,P04,2,0.001
+taijiquan,B3,4,P05,3,0.003
+taijiquan,B3,5,P06,3,0.001
+taijiquan,B3,6,P07,2,0.003
+taijiquan,B3,7,P08,3,0.001
+taijiquan,B3,8,P09,2,0.003
+taijiquan,B3,9,P10,3,0.003
+taijiquan,B3,10,P11,2,0.001
+taijiquan,B3,11,P12,3,0.003
+taijiquan,B4a,0,P01,2,0.001
+taijiquan,B4a,1,P02,2,0.001
+taijiquan,B4a,2,P03,3,0.001
+taijiquan,B4a,3,P04,3,0.003
+taijiquan,B4a,4,P05,2,0.003
+taijiquan,B4a,5,P06,3,0.003
+taijiquan,B4a,6,P07,3,0.003
+taijiquan,B4a,7,P08,3,0.001
+taijiquan,B4a,8,P09,3,0.003
+taijiquan,B4a,9,P10,3,0.001
+taijiquan,B4a,10,P11,2,0.001
+taijiquan,B4a,11,P12,2,0.003
+taijiquan,B4b,0,P01,2,0.003
+taijiquan,B4b,1,P02,2,0.001
+taijiquan,B4b,2,P03,2,0.001
+taijiquan,B4b,3,P04,2,0.003
+taijiquan,B4b,4,P05,2,0.003
+taijiquan,B4b,5,P06,2,0.003
+taijiquan,B4b,6,P07,3,0.003
+taijiquan,B4b,7,P08,3,0.001
+taijiquan,B4b,8,P09,3,0.003
+taijiquan,B4b,9,P10,3,0.001
+taijiquan,B4b,10,P11,3,0.001
+taijiquan,B4b,11,P12,3,0.003
+taijiquan,B5,0,P01,2,0.001
+taijiquan,B5,1,P02,3,0.003
+taijiquan,B5,2,P03,2,0.003
+taijiquan,B5,3,P04,2,0.001
+taijiquan,B5,4,P05,2,0.003
+taijiquan,B5,5,P06,2,0.001
+taijiquan,B5,6,P07,2,0.003
+taijiquan,B5,7,P08,3,0.003
+taijiquan,B5,8,P09,2,0.003
+taijiquan,B5,9,P10,2,0.003
+taijiquan,B5,10,P11,2,0.001
+taijiquan,B5,11,P12,2,0.003
+taijiquan,ours,0,P01,3,0.003
+taijiquan,ours,1,P02,3,0.003
+taijiquan,ours,2,P03,2,0.001
+taijiquan,ours,3,P04,3,0.001
+taijiquan,ours,4,P05,2,0.001
+taijiquan,ours,5,P06,3,0.003
+taijiquan,ours,6,P07,2,0.003
+taijiquan,ours,7,P08,3,0.003
+taijiquan,ours,8,P09,2,0.003
+taijiquan,ours,9,P10,2,0.001
+taijiquan,ours,10,P11,2,0.003
+taijiquan,ours,11,P12,2,0.003
+taijiquan,ours_tiltaug,0,P01,3,0.003
+taijiquan,ours_tiltaug,1,P02,3,0.003
+taijiquan,ours_tiltaug,2,P03,2,0.001
+taijiquan,ours_tiltaug,3,P04,3,0.001
+taijiquan,ours_tiltaug,4,P05,2,0.001
+taijiquan,ours_tiltaug,5,P06,3,0.003
+taijiquan,ours_tiltaug,6,P07,2,0.003
+taijiquan,ours_tiltaug,7,P08,3,0.003
+taijiquan,ours_tiltaug,8,P09,2,0.003
+taijiquan,ours_tiltaug,9,P10,2,0.001
+taijiquan,ours_tiltaug,10,P11,2,0.003
+taijiquan,ours_tiltaug,11,P12,2,0.003
+taijiquan,ours_pre,0,P01,3,0.003
+taijiquan,ours_pre,1,P02,3,0.003
+taijiquan,ours_pre,2,P03,2,0.001
+taijiquan,ours_pre,3,P04,3,0.001
+taijiquan,ours_pre,4,P05,2,0.001
+taijiquan,ours_pre,5,P06,3,0.003
+taijiquan,ours_pre,6,P07,2,0.003
+taijiquan,ours_pre,7,P08,3,0.003
+taijiquan,ours_pre,8,P09,2,0.003
+taijiquan,ours_pre,9,P10,2,0.001
+taijiquan,ours_pre,10,P11,2,0.003
+taijiquan,ours_pre,11,P12,2,0.003
+taijiquan,ours_logdist,0,P01,3,0.003
+taijiquan,ours_logdist,1,P02,3,0.003
+taijiquan,ours_logdist,2,P03,2,0.001
+taijiquan,ours_logdist,3,P04,3,0.001
+taijiquan,ours_logdist,4,P05,2,0.001
+taijiquan,ours_logdist,5,P06,3,0.003
+taijiquan,ours_logdist,6,P07,2,0.003
+taijiquan,ours_logdist,7,P08,3,0.003
+taijiquan,ours_logdist,8,P09,2,0.003
+taijiquan,ours_logdist,9,P10,2,0.001
+taijiquan,ours_logdist,10,P11,2,0.003
+taijiquan,ours_logdist,11,P12,2,0.003
+taijiquan,ours_notime,0,P01,3,0.003
+taijiquan,ours_notime,1,P02,3,0.003
+taijiquan,ours_notime,2,P03,2,0.001
+taijiquan,ours_notime,3,P04,3,0.001
+taijiquan,ours_notime,4,P05,2,0.001
+taijiquan,ours_notime,5,P06,3,0.003
+taijiquan,ours_notime,6,P07,2,0.003
+taijiquan,ours_notime,7,P08,3,0.003
+taijiquan,ours_notime,8,P09,2,0.003
+taijiquan,ours_notime,9,P10,2,0.001
+taijiquan,ours_notime,10,P11,2,0.003
+taijiquan,ours_notime,11,P12,2,0.003
+taijiquan,ours_optical,0,P01,3,0.003
+taijiquan,ours_optical,1,P02,3,0.003
+taijiquan,ours_optical,2,P03,2,0.001
+taijiquan,ours_optical,3,P04,3,0.001
+taijiquan,ours_optical,4,P05,2,0.001
+taijiquan,ours_optical,5,P06,3,0.003
+taijiquan,ours_optical,6,P07,2,0.003
+taijiquan,ours_optical,7,P08,3,0.003
+taijiquan,ours_optical,8,P09,2,0.003
+taijiquan,ours_optical,9,P10,2,0.001
+taijiquan,ours_optical,10,P11,2,0.003
+taijiquan,ours_optical,11,P12,2,0.003
+taijiquan,B5_optical,0,P01,2,0.001
+taijiquan,B5_optical,1,P02,3,0.003
+taijiquan,B5_optical,2,P03,2,0.003
+taijiquan,B5_optical,3,P04,2,0.001
+taijiquan,B5_optical,4,P05,2,0.003
+taijiquan,B5_optical,5,P06,2,0.001
+taijiquan,B5_optical,6,P07,2,0.003
+taijiquan,B5_optical,7,P08,3,0.003
+taijiquan,B5_optical,8,P09,2,0.003
+taijiquan,B5_optical,9,P10,2,0.003
+taijiquan,B5_optical,10,P11,2,0.001
+taijiquan,B5_optical,11,P12,2,0.003
+karate,B3,0,B0371 B0368 B0386 B0384,3,0.003
+karate,B3,1,B0403 B0367 B0391 B0393,3,0.003
+karate,B3,2,B0387 B0389 B0375 B0381,3,0.003
+karate,B3,3,B0385 B0399 B0383 B0398,2,0.003
+karate,B3,4,B0369 B0388 B0395 B0402,3,0.003
+karate,B3,5,B0370 B0377 B0379 B0382,3,0.003
+karate,B3,6,B0404 B0401 B0396 B0400,3,0.003
+karate,B3,7,B0392 B0376 B0380,2,0.003
+karate,B3,8,B0378 B0373 B0374,2,0.003
+karate,B3,9,B0405 B0394 B0372,3,0.003
+karate,B5,0,B0371 B0368 B0386 B0384,3,0.001
+karate,B5,1,B0403 B0367 B0391 B0393,3,0.001
+karate,B5,2,B0387 B0389 B0375 B0381,2,0.003
+karate,B5,3,B0385 B0399 B0383 B0398,2,0.003
+karate,B5,4,B0369 B0388 B0395 B0402,3,0.003
+karate,B5,5,B0370 B0377 B0379 B0382,3,0.001
+karate,B5,6,B0404 B0401 B0396 B0400,3,0.003
+karate,B5,7,B0392 B0376 B0380,3,0.001
+karate,B5,8,B0378 B0373 B0374,3,0.001
+karate,B5,9,B0405 B0394 B0372,3,0.003
+karate,ours,0,B0371 B0368 B0386 B0384,2,0.003
+karate,ours,1,B0403 B0367 B0391 B0393,2,0.003
+karate,ours,2,B0387 B0389 B0375 B0381,3,0.003
+karate,ours,3,B0385 B0399 B0383 B0398,3,0.003
+karate,ours,4,B0369 B0388 B0395 B0402,2,0.003
+karate,ours,5,B0370 B0377 B0379 B0382,2,0.003
+karate,ours,6,B0404 B0401 B0396 B0400,2,0.003
+karate,ours,7,B0392 B0376 B0380,2,0.003
+karate,ours,8,B0378 B0373 B0374,2,0.003
+karate,ours,9,B0405 B0394 B0372,2,0.003

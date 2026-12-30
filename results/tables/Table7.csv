@@ -1,0 +1,10 @@
+﻿"Dataset, model",Scheme,Nominal,Coverage [95% CI],Minimum,Median half-width
+"Taijiquan, ridge","A, random clips",80%,"66.3% [58.2, 73.9]",40%,0.77 SD
+"Taijiquan, ridge","B, pooled residuals",80%,"78.5% [72.3, 84.3]",60%,0.98 SD
+"Taijiquan, ridge","C, hierarchical",80%,"96.1% [93.3, 98.3]",85%,2.21 SD
+"Taijiquan, ours","A, random clips",80%,"67.5% [61.5, 73.4]",51%,0.71 SD
+"Taijiquan, ours","B, pooled residuals",80%,"79.3% [73.7, 84.6]",62%,1.06 SD
+"Taijiquan, ours","C, hierarchical",80%,"97.4% [95.7, 98.7]",91%,2.36 SD
+"Karate grade, ridge","A, random clips",90%,"81.7% [71.2, 90.8]",0%,3.93 grades
+"Karate grade, ridge","B, pooled residuals",90%,"87.9% [80.2, 94.3]",11%,5.00 grades
+"Karate grade, ridge","C, hierarchical",90%,"95.7% [92.0, 98.5]",50%,6.21 grades

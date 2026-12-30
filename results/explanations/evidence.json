@@ -1,0 +1,1307 @@
+[
+ {
+  "clip": "P05T03C02G08D01S01",
+  "technique": "G08",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 58.590919494628906,
+    "prob": 1.0,
+    "half_width": 13.989181530565496,
+    "time": 0.5977653631284916,
+    "reference_value": 56.32548247904342,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 153.011962890625,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.5977653631284916,
+    "reference_value": 157.45253300478808,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P03T03C03G08D01S01",
+  "technique": "G08",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 49.9317741394043,
+    "prob": 0.8855027548209367,
+    "half_width": 13.989181530565496,
+    "time": 0.7448979591836735,
+    "reference_value": 47.92070176760296,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 152.46115112304688,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.7448979591836735,
+    "reference_value": 148.57095263064633,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P07T03C01G08D01S01",
+  "technique": "G08",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 56.52964401245117,
+    "prob": 0.9917355371900828,
+    "half_width": 13.989181530565496,
+    "time": 0.6956521739130435,
+    "reference_value": 53.44227909447278,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 157.1896514892578,
+    "prob": 0.9796979400264505,
+    "half_width": 14.948786289036304,
+    "time": 0.6956521739130435,
+    "reference_value": 148.15355504066042,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P05T02C02G08D01S02",
+  "technique": "G08",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 59.67478561401367,
+    "prob": 1.0,
+    "half_width": 13.989181530565496,
+    "time": 0.5714285714285714,
+    "reference_value": 56.79363787184476,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 153.7584228515625,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.5714285714285714,
+    "reference_value": 157.73881718440737,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P01T02C05G08D02S02",
+  "technique": "G08",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 52.11768341064453,
+    "prob": 0.9829545454545454,
+    "half_width": 13.989181530565496,
+    "time": 0.6451612903225806,
+    "reference_value": 51.354410566734906,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 150.02796936035156,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.6451612903225806,
+    "reference_value": 144.1598022418977,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P11T03C01G08D02S01",
+  "technique": "G08",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 63.69118118286133,
+    "prob": 1.0,
+    "half_width": 13.989181530565496,
+    "time": 0.6165254237288136,
+    "reference_value": 61.15229998920432,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 156.28359985351562,
+    "prob": 0.9949131016042781,
+    "half_width": 14.948786289036304,
+    "time": 0.6165254237288136,
+    "reference_value": 157.16841751366042,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P11T02C01G08D01S02",
+  "technique": "G08",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 63.03694534301758,
+    "prob": 1.0,
+    "half_width": 13.989181530565496,
+    "time": 0.9848866498740554,
+    "reference_value": 54.53885462717558,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 157.8566436767578,
+    "prob": 0.9729298918981083,
+    "half_width": 14.948786289036304,
+    "time": 0.9848866498740554,
+    "reference_value": 157.45489337244766,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P12T03C01G08D02S01",
+  "technique": "G08",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 59.84690475463867,
+    "prob": 1.0,
+    "half_width": 13.989181530565496,
+    "time": 0.5707964601769911,
+    "reference_value": 59.87992286968896,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 152.67562866210938,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.5707964601769911,
+    "reference_value": 160.54227093564222,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P09T03C01G08D02S02",
+  "technique": "G08",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 55.41217041015625,
+    "prob": 0.9876033057851239,
+    "half_width": 13.989181530565496,
+    "time": 0.5652173913043478,
+    "reference_value": 60.72202090248981,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 152.47535705566406,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.5652173913043478,
+    "reference_value": 138.3041361838439,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P03T02C02G08D02S01",
+  "technique": "G08",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 49.79213333129883,
+    "prob": 0.8803779776373358,
+    "half_width": 13.989181530565496,
+    "time": 0.3872180451127819,
+    "reference_value": 46.26309577025112,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 148.6143798828125,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.3872180451127819,
+    "reference_value": 147.026940337638,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P06T02C02G09D02S01",
+  "technique": "G09",
+  "detected": [
+   {
+    "code": "26",
+    "value": -4.76779842376709,
+    "prob": 0.859090909090909,
+    "half_width": 10.033634930697309,
+    "time": 0.8918918918918919,
+    "reference_value": -7.229393853081597,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P12T03C01G09D02S01",
+  "technique": "G09",
+  "detected": [
+   {
+    "code": "26",
+    "value": -2.7879650592803955,
+    "prob": 0.7291666666666667,
+    "half_width": 10.033634930697309,
+    "time": 0.7936507936507936,
+    "reference_value": -2.52502104195442,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P10T02C01G09D02S02",
+  "technique": "G09",
+  "detected": [
+   {
+    "code": "26",
+    "value": -3.747344970703125,
+    "prob": 0.7901515151515152,
+    "half_width": 10.033634930697309,
+    "time": 0.3092783505154639,
+    "reference_value": -7.851701046060199,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P08T02C03G09D01S02",
+  "technique": "G09",
+  "detected": [
+   {
+    "code": "26",
+    "value": -3.811861753463745,
+    "prob": 0.7901515151515152,
+    "half_width": 10.033634930697309,
+    "time": 0.7317073170731707,
+    "reference_value": -7.821902504450159,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P04T02C03G09D02S02",
+  "technique": "G09",
+  "detected": [
+   {
+    "code": "26",
+    "value": -6.435434818267822,
+    "prob": 0.9393939393939394,
+    "half_width": 10.033634930697309,
+    "time": 0.6022727272727273,
+    "reference_value": -7.310233561197917,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P03T03C01G09D01S01",
+  "technique": "G09",
+  "detected": [
+   {
+    "code": "26",
+    "value": -3.4619979858398438,
+    "prob": 0.8564393939393938,
+    "half_width": 10.033634930697309,
+    "time": 0.5769230769230769,
+    "reference_value": 2.038050522038966,
+    "reference_deviation": 0
+   }
+  ]
+ },
+ {
+  "clip": "P04T03C01G09D02S01",
+  "technique": "G09",
+  "detected": [
+   {
+    "code": "26",
+    "value": -8.793642044067383,
+    "prob": 0.9962121212121212,
+    "half_width": 10.033634930697309,
+    "time": 0.6268656716417911,
+    "reference_value": -8.53963623046875,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P11T02C02G09D02S01",
+  "technique": "G09",
+  "detected": [
+   {
+    "code": "26",
+    "value": -8.040426254272461,
+    "prob": 0.9886363636363636,
+    "half_width": 10.033634930697309,
+    "time": 0.9351851851851852,
+    "reference_value": -13.392481948390152,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P01T02C03G09D02S01",
+  "technique": "G09",
+  "detected": [
+   {
+    "code": "26",
+    "value": -2.4286835193634033,
+    "prob": 0.7613636363636364,
+    "half_width": 10.033634930697309,
+    "time": 0.6708860759493671,
+    "reference_value": -0.5970608458227041,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P03T02C14G09D02S02",
+  "technique": "G09",
+  "detected": [
+   {
+    "code": "26",
+    "value": -4.190322399139404,
+    "prob": 0.9234848484848484,
+    "half_width": 10.033634930697309,
+    "time": 0.8191489361702128,
+    "reference_value": 2.541865596064815,
+    "reference_deviation": 0
+   }
+  ]
+ },
+ {
+  "clip": "P10T03C01G10D02S01",
+  "technique": "G10",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 51.5910530090332,
+    "prob": 0.931301652892562,
+    "half_width": 13.989181530565496,
+    "time": 0.6262425447316103,
+    "reference_value": 61.19909384851307,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 155.608642578125,
+    "prob": 0.9977540106951873,
+    "half_width": 14.948786289036304,
+    "time": 0.6262425447316103,
+    "reference_value": 157.77137664688712,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P03T02C12G10D01S01",
+  "technique": "G10",
+  "detected": [
+   {
+    "code": "50b",
+    "value": 151.2667999267578,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.7932960893854749,
+    "reference_value": 151.92342321536032,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P02T02C09G10D01S02",
+  "technique": "G10",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 46.07471466064453,
+    "prob": 0.6014767187200127,
+    "half_width": 13.989181530565496,
+    "time": 0.6149732620320856,
+    "reference_value": 44.022841181705246,
+    "reference_deviation": 0
+   },
+   {
+    "code": "50b",
+    "value": 153.52284240722656,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.6149732620320856,
+    "reference_value": 143.34107500232852,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P06T03C02G10D02S01",
+  "technique": "G10",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 55.57612991333008,
+    "prob": 0.9876033057851239,
+    "half_width": 13.989181530565496,
+    "time": 0.848780487804878,
+    "reference_value": 53.12614303420122,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 152.55674743652344,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.848780487804878,
+    "reference_value": 150.93596803110083,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P07T02C01G10D02S01",
+  "technique": "G10",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 55.78196334838867,
+    "prob": 0.9896694214876033,
+    "half_width": 13.989181530565496,
+    "time": 0.6116504854368932,
+    "reference_value": 51.80178106117447,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 154.9445037841797,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.6116504854368932,
+    "reference_value": 151.02190066632616,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P05T02C04G10D01S02",
+  "technique": "G10",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 55.87331008911133,
+    "prob": 0.9896694214876033,
+    "half_width": 13.989181530565496,
+    "time": 0.7647058823529411,
+    "reference_value": 56.13374197552063,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 154.03680419921875,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.7647058823529411,
+    "reference_value": 160.04867591095362,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P02T02C09G10D02S01",
+  "technique": "G10",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 46.316646575927734,
+    "prob": 0.6324183901099762,
+    "half_width": 13.989181530565496,
+    "time": 0.8362573099415205,
+    "reference_value": 43.79531410298266,
+    "reference_deviation": 0
+   },
+   {
+    "code": "50b",
+    "value": 151.07330322265625,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.8362573099415205,
+    "reference_value": 147.84053572213045,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P10T02C03G10D02S02",
+  "technique": "G10",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 53.34461212158203,
+    "prob": 0.965392561983471,
+    "half_width": 13.989181530565496,
+    "time": 0.6470588235294118,
+    "reference_value": 59.14490660384184,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 156.00607299804688,
+    "prob": 0.9963335561497327,
+    "half_width": 14.948786289036304,
+    "time": 0.6470588235294118,
+    "reference_value": 157.44025341647915,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P10T03C01G10D01S01",
+  "technique": "G10",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 49.49689483642578,
+    "prob": 0.854804384563743,
+    "half_width": 13.989181530565496,
+    "time": 0.6199524940617577,
+    "reference_value": 52.37096598733588,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 154.0912628173828,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.6199524940617577,
+    "reference_value": 158.23592984656707,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P06T02C01G10D01S02",
+  "technique": "G10",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 51.15155029296875,
+    "prob": 0.9180440771349861,
+    "half_width": 13.989181530565496,
+    "time": 0.8471615720524017,
+    "reference_value": 54.29309390397226,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 154.24327087402344,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.8471615720524017,
+    "reference_value": 154.3245795677242,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P03T02C15G11D01S01",
+  "technique": "G11",
+  "detected": [
+   {
+    "code": "23a",
+    "value": -9.889677047729492,
+    "prob": 0.9545454545454546,
+    "half_width": 18.9634169473367,
+    "time": 0.4789272030651341,
+    "reference_value": -1.6908930990944675,
+    "reference_deviation": 1
+   },
+   {
+    "code": "23b",
+    "value": 155.51101684570312,
+    "prob": 0.9886363636363636,
+    "half_width": 22.376180913918873,
+    "time": 0.4789272030651341,
+    "reference_value": 157.53444804850562,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P11T02C05G11D01S02",
+  "technique": "G11",
+  "detected": [
+   {
+    "code": "23a",
+    "value": -26.478282928466797,
+    "prob": 1.0,
+    "half_width": 18.9634169473367,
+    "time": 0.6219178082191781,
+    "reference_value": -28.89692115492455,
+    "reference_deviation": 1
+   },
+   {
+    "code": "23b",
+    "value": 153.61097717285156,
+    "prob": 1.0,
+    "half_width": 22.376180913918873,
+    "time": 0.6219178082191781,
+    "reference_value": 153.25316339749912,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P05T03C02G11D02S01",
+  "technique": "G11",
+  "detected": [
+   {
+    "code": "23a",
+    "value": -26.116817474365234,
+    "prob": 1.0,
+    "half_width": 18.9634169473367,
+    "time": 0.6130653266331658,
+    "reference_value": -27.686974087609297,
+    "reference_deviation": 1
+   },
+   {
+    "code": "23b",
+    "value": 155.09255981445312,
+    "prob": 0.9943181818181818,
+    "half_width": 22.376180913918873,
+    "time": 0.6130653266331658,
+    "reference_value": 164.14158191693278,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P12T03C03G11D02S01",
+  "technique": "G11",
+  "detected": [
+   {
+    "code": "23a",
+    "value": -5.887660503387451,
+    "prob": 0.8011363636363636,
+    "half_width": 18.9634169473367,
+    "time": 0.5207373271889401,
+    "reference_value": -7.673856132450468,
+    "reference_deviation": 1
+   },
+   {
+    "code": "23b",
+    "value": 152.27847290039062,
+    "prob": 1.0,
+    "half_width": 22.376180913918873,
+    "time": 0.5207373271889401,
+    "reference_value": 157.08726082413216,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P01T02C07G11D01S02",
+  "technique": "G11",
+  "detected": [
+   {
+    "code": "23a",
+    "value": -11.488137245178223,
+    "prob": 0.9886363636363636,
+    "half_width": 18.9634169473367,
+    "time": 0.6305732484076433,
+    "reference_value": 4.331433607723453,
+    "reference_deviation": 0
+   },
+   {
+    "code": "23b",
+    "value": 154.422607421875,
+    "prob": 1.0,
+    "half_width": 22.376180913918873,
+    "time": 0.6305732484076433,
+    "reference_value": 158.26312614977255,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P07T02C04G11D01S01",
+  "technique": "G11",
+  "detected": [
+   {
+    "code": "23a",
+    "value": -31.04617691040039,
+    "prob": 1.0,
+    "half_width": 18.9634169473367,
+    "time": 0.5971563981042654,
+    "reference_value": -33.30106137216171,
+    "reference_deviation": 1
+   },
+   {
+    "code": "23b",
+    "value": 156.85740661621094,
+    "prob": 0.9071969696969696,
+    "half_width": 22.376180913918873,
+    "time": 0.5971563981042654,
+    "reference_value": 159.93682842613728,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P06T03C01G11D02S01",
+  "technique": "G11",
+  "detected": [
+   {
+    "code": "23a",
+    "value": -7.708966255187988,
+    "prob": 0.875,
+    "half_width": 18.9634169473367,
+    "time": 0.5615384615384615,
+    "reference_value": -21.764879916917792,
+    "reference_deviation": 1
+   },
+   {
+    "code": "23b",
+    "value": 158.35305786132812,
+    "prob": 0.8484848484848485,
+    "half_width": 22.376180913918873,
+    "time": 0.5615384615384615,
+    "reference_value": 153.30443566383113,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P03T02C09G11D02S01",
+  "technique": "G11",
+  "detected": [
+   {
+    "code": "23a",
+    "value": -12.02256965637207,
+    "prob": 0.9545454545454546,
+    "half_width": 18.9634169473367,
+    "time": 0.3654618473895582,
+    "reference_value": -3.236077034196057,
+    "reference_deviation": 1
+   },
+   {
+    "code": "23b",
+    "value": 156.139404296875,
+    "prob": 0.956439393939394,
+    "half_width": 22.376180913918873,
+    "time": 0.3654618473895582,
+    "reference_value": 160.7431830136727,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P03T02C03G11D01S01",
+  "technique": "G11",
+  "detected": [
+   {
+    "code": "23a",
+    "value": -9.407800674438477,
+    "prob": 0.9356060606060606,
+    "half_width": 18.9634169473367,
+    "time": 0.4698275862068966,
+    "reference_value": 2.397670840166632,
+    "reference_deviation": 0
+   },
+   {
+    "code": "23b",
+    "value": 155.9638214111328,
+    "prob": 0.956439393939394,
+    "half_width": 22.376180913918873,
+    "time": 0.4698275862068966,
+    "reference_value": 153.76936096676476,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P06T03C01G11D01S01",
+  "technique": "G11",
+  "detected": [
+   {
+    "code": "23a",
+    "value": -9.039352416992188,
+    "prob": 0.9166666666666665,
+    "half_width": 18.9634169473367,
+    "time": 0.4420289855072464,
+    "reference_value": -22.53860502586217,
+    "reference_deviation": 1
+   },
+   {
+    "code": "23b",
+    "value": 157.30941772460938,
+    "prob": 0.9071969696969696,
+    "half_width": 22.376180913918873,
+    "time": 0.4420289855072464,
+    "reference_value": 152.3842749742828,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P01T02C07G12D02S02",
+  "technique": "G12",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 52.96266555786133,
+    "prob": 0.9905303030303031,
+    "half_width": 13.989181530565496,
+    "time": 0.9873949579831932,
+    "reference_value": 49.04490167362346,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 152.87936401367188,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.9873949579831932,
+    "reference_value": 151.06562766940743,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P03T02C15G12D01S01",
+  "technique": "G12",
+  "detected": [
+   {
+    "code": "50b",
+    "value": 152.0387725830078,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.597667638483965,
+    "reference_value": 151.6774173714234,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P07T02C02G12D01S01",
+  "technique": "G12",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 52.60546875,
+    "prob": 0.9471418732782371,
+    "half_width": 13.989181530565496,
+    "time": 0.7749077490774908,
+    "reference_value": 51.791583848410525,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 158.08425903320312,
+    "prob": 0.9589201824424785,
+    "half_width": 14.948786289036304,
+    "time": 0.7749077490774908,
+    "reference_value": 151.807688938911,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P03T02C13G12D01S02",
+  "technique": "G12",
+  "detected": [
+   {
+    "code": "50b",
+    "value": 149.23599243164062,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.8583106267029973,
+    "reference_value": 153.4285178348808,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P12T03C02G12D02S01",
+  "technique": "G12",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 53.03263473510742,
+    "prob": 0.9492079889807162,
+    "half_width": 13.989181530565496,
+    "time": 0.5724381625441696,
+    "reference_value": 56.60129982532581,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 153.8262176513672,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.5724381625441696,
+    "reference_value": 158.29145144018895,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P03T02C15G12D01S02",
+  "technique": "G12",
+  "detected": [
+   {
+    "code": "50b",
+    "value": 149.1486053466797,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.3634020618556701,
+    "reference_value": 150.9145116763729,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P04T02C03G12D01S02",
+  "technique": "G12",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 49.91367721557617,
+    "prob": 0.8777264624858209,
+    "half_width": 13.989181530565496,
+    "time": 0.3775510204081632,
+    "reference_value": 49.80418687990791,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 154.24180603027344,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.3775510204081632,
+    "reference_value": 151.40266478000265,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P03T02C11G12D01S01",
+  "technique": "G12",
+  "detected": [
+   {
+    "code": "50b",
+    "value": 150.29360961914062,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.6708860759493671,
+    "reference_value": 151.44350554642534,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P12T02C02G12D02S02",
+  "technique": "G12",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 54.388633728027344,
+    "prob": 0.981404958677686,
+    "half_width": 13.989181530565496,
+    "time": 0.7671568627450981,
+    "reference_value": 56.73970339005234,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 152.4858856201172,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.7671568627450981,
+    "reference_value": 157.5971196122402,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P04T02C03G12D02S01",
+  "technique": "G12",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 47.41655349731445,
+    "prob": 0.6835273898949076,
+    "half_width": 13.989181530565496,
+    "time": 0.8724489795918368,
+    "reference_value": 49.709656473714055,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 150.5970458984375,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.8724489795918368,
+    "reference_value": 149.83093470395104,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P01T02C04G13D02S02",
+  "technique": "G13",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 55.61223220825195,
+    "prob": 1.0,
+    "half_width": 13.989181530565496,
+    "time": 0.3532608695652174,
+    "reference_value": 47.43959635752872,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 154.9042205810547,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.3532608695652174,
+    "reference_value": 141.1117796593526,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P04T03C02G13D02S01",
+  "technique": "G13",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 49.1641960144043,
+    "prob": 0.8380144174438638,
+    "half_width": 13.989181530565496,
+    "time": 0.8232848232848233,
+    "reference_value": 50.34256003292038,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 151.6530303955078,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.8232848232848233,
+    "reference_value": 152.54041434825828,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P02T02C06G13D02S02",
+  "technique": "G13",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 48.35639190673828,
+    "prob": 0.829863765554209,
+    "half_width": 13.989181530565496,
+    "time": 0.2574931880108992,
+    "reference_value": 48.263218571044,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 151.8677520751953,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.2574931880108992,
+    "reference_value": 148.85970223369242,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P04T03C01G13D01S01",
+  "technique": "G13",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 51.09664535522461,
+    "prob": 0.9159779614325069,
+    "half_width": 13.989181530565496,
+    "time": 0.924433249370277,
+    "reference_value": 52.01693430571916,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 155.02273559570312,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.924433249370277,
+    "reference_value": 155.98250774325714,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P06T03C02G13D02S01",
+  "technique": "G13",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 55.59562301635742,
+    "prob": 0.9876033057851239,
+    "half_width": 13.989181530565496,
+    "time": 0.3278985507246377,
+    "reference_value": 54.19714028896524,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 151.59390258789062,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.3278985507246377,
+    "reference_value": 151.70101957653495,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P07T02C02G13D02S01",
+  "technique": "G13",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 56.312469482421875,
+    "prob": 0.9896694214876033,
+    "half_width": 13.989181530565496,
+    "time": 0.5206463195691203,
+    "reference_value": 55.14483694988715,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 155.8305206298828,
+    "prob": 0.9963335561497327,
+    "half_width": 14.948786289036304,
+    "time": 0.5206463195691203,
+    "reference_value": 157.4518368233356,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P10T03C04G13D01S01",
+  "technique": "G13",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 52.22648239135742,
+    "prob": 0.9373278236914601,
+    "half_width": 13.989181530565496,
+    "time": 0.36,
+    "reference_value": 60.02097141699485,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 156.44041442871094,
+    "prob": 0.9940040106951872,
+    "half_width": 14.948786289036304,
+    "time": 0.36,
+    "reference_value": 158.67800634838974,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P03T02C11G13D02S02",
+  "technique": "G13",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 47.983306884765625,
+    "prob": 0.7641754799093724,
+    "half_width": 13.989181530565496,
+    "time": 0.3623188405797101,
+    "reference_value": 49.990896790396405,
+    "reference_deviation": 1
+   },
+   {
+    "code": "50b",
+    "value": 149.13998413085938,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.3623188405797101,
+    "reference_value": 148.83807530209162,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P03T02C01G13D01S02",
+  "technique": "G13",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 46.85752487182617,
+    "prob": 0.6636208869044818,
+    "half_width": 13.989181530565496,
+    "time": 0.2066326530612245,
+    "reference_value": 44.50458510020683,
+    "reference_deviation": 0
+   },
+   {
+    "code": "50b",
+    "value": 152.6611328125,
+    "prob": 1.0,
+    "half_width": 14.948786289036304,
+    "time": 0.2066326530612245,
+    "reference_value": 152.1567221371326,
+    "reference_deviation": 1
+   }
+  ]
+ },
+ {
+  "clip": "P01T02C07G13D01S02",
+  "technique": "G13",
+  "detected": [
+   {
+    "code": "50a",
+    "value": 56.38044357299805,
+    "prob": 1.0,
+    "half_width": 13.989181530565496,
+    "time": 0.5921052631578947,
+    "reference_value": 44.55663942221376,
+    "reference_deviation": 0
+   },
+   {
+    "code": "50b",
+    "value": 155.73947143554688,
+    "prob": 0.9963335561497327,
+    "half_width": 14.948786289036304,
+    "time": 0.5921052631578947,
+    "reference_value": 152.50203584776568,
+    "reference_deviation": 1
+   }
+  ]
+ }
+]

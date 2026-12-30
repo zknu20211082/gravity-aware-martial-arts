@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gravattn"
+version = "1.0.0"
+description = "Gravity-aware attention for measuring rule deviations in martial arts"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Yansen Li" },
+    { name = "Yafeng Kang" },
+    { name = "Chenggen Peng" },
+    { name = "Jie Ning" },
+    { name = "Pengchao Li" },
+    { name = "Yajun Zhou" },
+]
+dependencies = [
+    "numpy",
+    "scipy",
+    "pandas",
+    "matplotlib",
+    "torch",
+]
+
+[project.optional-dependencies]
+data = ["ezc3d", "openpyxl"]
+explanations = ["transformers", "accelerate", "safetensors"]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["gravattn"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.black]
+line-length = 100

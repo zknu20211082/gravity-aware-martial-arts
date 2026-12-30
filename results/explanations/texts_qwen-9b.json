@@ -1,0 +1,2522 @@
+[
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P05T03C02G08D01S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P03T03C03G08D01S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P07T03C01G08D01S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P05T02C02G08D01S02",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P01T02C05G08D02S02",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P11T03C01G08D02S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P11T02C01G08D01S02",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P12T03C01G08D02S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P09T03C01G08D02S02",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P03T02C02G08D02S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P06T02C02G09D02S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P12T03C01G09D02S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P10T02C01G09D02S02",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P08T02C03G09D01S02",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P04T02C03G09D02S02",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P03T03C01G09D01S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P04T03C01G09D02S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P11T02C02G09D02S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P01T02C03G09D02S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P03T02C14G09D02S02",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P10T03C01G10D02S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P03T02C12G10D01S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P02T02C09G10D01S02",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P06T03C02G10D02S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P07T02C01G10D02S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P05T02C04G10D01S02",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P02T02C09G10D02S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P10T02C03G10D02S02",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P10T03C01G10D01S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P06T02C01G10D01S02",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P03T02C15G11D01S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P11T02C05G11D01S02",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P05T03C02G11D02S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P12T03C03G11D02S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P01T02C07G11D01S02",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P07T02C04G11D01S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P06T03C01G11D02S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P03T02C09G11D02S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P03T02C03G11D01S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P06T03C01G11D01S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P01T02C07G12D02S02",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P03T02C15G12D01S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P07T02C02G12D01S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P03T02C13G12D01S02",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P12T03C02G12D02S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P03T02C15G12D01S02",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P04T02C03G12D01S02",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P03T02C11G12D01S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P12T02C02G12D02S02",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P04T02C03G12D02S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P01T02C04G13D02S02",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P04T03C02G13D02S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P02T02C06G13D02S02",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P04T03C01G13D01S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P06T03C02G13D02S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P07T02C02G13D02S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P10T03C04G13D01S01",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P03T02C11G13D02S02",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P03T02C01G13D01S02",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"en",
+  "clip":"P01T02C07G13D01S02",
+  "text":"No deviation."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P05T03C02G08D01S01",
+  "text":"无偏差。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P03T03C03G08D01S01",
+  "text":"无偏差。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P07T03C01G08D01S01",
+  "text":"无偏差。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P05T02C02G08D01S02",
+  "text":"无偏差。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P01T02C05G08D02S02",
+  "text":"无偏差。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P11T03C01G08D02S01",
+  "text":"无偏差。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P11T02C01G08D01S02",
+  "text":"无偏差。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P12T03C01G08D02S01",
+  "text":"无偏差。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P09T03C01G08D02S02",
+  "text":"无偏差。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P03T02C02G08D02S01",
+  "text":"无偏差。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P06T02C02G09D02S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P12T03C01G09D02S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P10T02C01G09D02S02",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P08T02C03G09D01S02",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P04T02C03G09D02S02",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P03T03C01G09D01S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P04T03C01G09D02S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P11T02C02G09D02S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P01T02C03G09D02S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P03T02C14G09D02S02",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P10T03C01G10D02S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P03T02C12G10D01S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P02T02C09G10D01S02",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P06T03C02G10D02S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P07T02C01G10D02S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P05T02C04G10D01S02",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P02T02C09G10D02S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P10T02C03G10D02S02",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P10T03C01G10D01S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P06T02C01G10D01S02",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P03T02C15G11D01S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P11T02C05G11D01S02",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P05T03C02G11D02S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P12T03C03G11D02S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P01T02C07G11D01S02",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P07T02C04G11D01S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P06T03C01G11D02S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P03T02C09G11D02S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P03T02C03G11D01S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P06T03C01G11D01S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P01T02C07G12D02S02",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P03T02C15G12D01S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P07T02C02G12D01S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P03T02C13G12D01S02",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P12T03C02G12D02S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P03T02C15G12D01S02",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P04T02C03G12D01S02",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P03T02C11G12D01S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P12T02C02G12D02S02",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P04T02C03G12D02S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P01T02C04G13D02S02",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P04T03C02G13D02S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P02T02C06G13D02S02",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P04T03C01G13D01S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P06T03C02G13D02S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P07T02C02G13D02S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P10T03C04G13D01S01",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P03T02C11G13D02S02",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P03T02C01G13D01S02",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"name",
+  "lang":"zh",
+  "clip":"P01T02C07G13D01S02",
+  "text":"无偏差"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P05T03C02G08D01S01",
+  "text":"50a | front thigh angle exceeds 45 degrees | The front thigh is too vertical in the bow stance, which reduces stability and power; correct by relaxing the knee and sinking the hips to bring the thigh angle between horizontal and 45 degrees above horizontal.\n50b | rear knee is too straight | The rear leg is not sufficiently bent to maintain the proper bow stance structure; correct by bending the rear knee more to keep the weight distribution balanced and the posture grounded."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P03T03C03G08D01S01",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so you should lower your center of gravity to reduce the angle.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body weight and generate power, so you need to relax the rear knee to achieve the correct flexion."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P07T03C01G08D01S01",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so you should lower your center of gravity to keep the thigh within this range.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body's weight and generate power, so you need to relax the rear knee to achieve the correct degree of flexion."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P05T02C02G08D01S02",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so you should lower your center of gravity to keep the thigh within this range.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body's weight and generate power, so you need to relax the rear knee to achieve the correct degree of flexion."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P01T02C05G08D02S02",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so you should lower your center of gravity to reduce the angle.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body weight and generate power, so you need to relax the rear knee to achieve the correct flexion."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P11T03C01G08D02S01",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so you should lower your center of gravity to keep the thigh within this range.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body's weight and generate power, so you need to relax the rear knee to achieve the correct degree of flexion."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P11T02C01G08D01S02",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so you should lower your center of gravity to keep the thigh within this range.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body's weight and generate power, so you need to relax the rear knee to achieve the required flexion."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P12T03C01G08D02S01",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so you should lower your center of gravity to keep the thigh within this range.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body's weight and generate power, so you need to relax the rear knee to achieve the required flexion."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P09T03C01G08D02S02",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so you should lower your center of gravity to reduce the angle.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body weight and generate power, so you need to relax the rear knee to achieve the correct flexion."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P03T02C02G08D02S01",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so you should lower your center of gravity slightly to reduce the angle.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body's weight and generate power, so you need to relax the rear knee to achieve the required flexion."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P06T02C02G09D02S01",
+  "text":"26 | raised knee is below waist level | the raised knee must be lifted directly above the waist to maintain proper alignment and balance in this stance."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P12T03C01G09D02S01",
+  "text":"26 | raised knee is below waist level | the raised knee must be lifted directly above the waist to maintain proper alignment and balance in this posture."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P10T02C01G09D02S02",
+  "text":"26 | raised knee is below waist level | the raised knee must be lifted to at least waist height to maintain proper alignment and balance in this stance."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P08T02C03G09D01S02",
+  "text":"26 | raised knee is below waist level | the raised knee must be lifted directly above the waist to maintain proper alignment and balance, so ensure the knee rises high enough to clear the waist line."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P04T02C03G09D02S02",
+  "text":"26 | raised knee is below waist level | the raised knee must be lifted directly above the waist to maintain proper alignment and balance in this stance."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P03T03C01G09D01S01",
+  "text":"26 | raised knee is below waist level | the raised knee must be lifted to at least waist height to maintain proper balance and structure in this stance."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P04T03C01G09D02S01",
+  "text":"26 | raised knee is below waist level | the raised knee must be lifted directly above the waist to maintain proper alignment and balance."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P11T02C02G09D02S01",
+  "text":"26 | raised knee is below waist level | the raised knee must be lifted directly above the waist to maintain proper alignment and balance in this stance."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P01T02C03G09D02S01",
+  "text":"26 | raised knee is below waist level | the raised knee must be lifted directly above the waist to maintain proper alignment and balance in this stance."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P03T02C14G09D02S02",
+  "text":"26 | raised knee is below waist level | the raised knee must be lifted directly above the waist to maintain proper alignment and balance in this posture."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P10T03C01G10D02S01",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so you should lower your center of gravity to keep the thigh within the correct range.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body's weight and generate power, so you need to relax the rear knee to achieve the required flexion."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P03T02C12G10D01S01",
+  "text":"50b | rear knee bent at 151° instead of being straight | In a bow stance, the rear leg must remain relatively straight to maintain stability, so you should extend the rear knee further to avoid an obvious bend."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P02T02C09G10D01S02",
+  "text":"50a | front thigh angle exceeds the 45-degree upper limit | The front thigh is raised too high in the bow stance, causing the body to lose the necessary forward lean and stability; lower the front knee until the thigh angle falls within the required range between horizontal and 45 degrees above horizontal.\n50b | rear knee angle is too bent | The rear leg is excessively flexed in the bow stance, breaking the structural integrity of the stance; straighten the rear leg slightly so the knee angle approaches the limit of 165 degrees while maintaining a stable, extended position."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P06T03C02G10D02S01",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so you should lower your center of gravity to keep the thigh within this range.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body's weight and generate power, so you need to relax the rear knee to achieve the required flexion."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P07T02C01G10D02S01",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so you should lower your center of gravity to reduce the angle.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body weight and generate power, so you need to relax the rear knee to achieve the required flexion."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P05T02C04G10D01S02",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so you should lower your center of gravity to reduce the angle.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body weight and generate power, so you need to relax the rear knee to achieve the correct curvature."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P02T02C09G10D02S01",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so you should lower your center of gravity slightly to reduce the angle.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body weight and generate power, so you need to relax the rear knee to achieve the required flexion."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P10T02C03G10D02S02",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so you should lower your center of gravity to reduce the angle.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body weight and generate power, so you need to relax the rear knee to achieve the correct curvature."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P10T03C01G10D01S01",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so you should lower your center of gravity to keep the thigh within this range.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body's weight and generate power, so you must ensure the rear knee is flexed rather than locked straight."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P06T02C01G10D01S02",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so you should lower your center of gravity to reduce the front thigh angle.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body weight and generate power, so you need to increase the bend in the rear knee."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P03T02C15G11D01S01",
+  "text":"23a | raised leg is below horizontal level | The kicking leg must be lifted until the thigh is at least parallel to the ground to ensure proper height and power.\n23b | the raised leg is bent | The knee of the kicking leg should be fully extended to maximize reach and maintain the structural integrity of the strike."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P11T02C05G11D01S02",
+  "text":"23a | -26° vs 0° | The raised leg is positioned below the horizontal level, which requires lifting the leg until it is at least parallel to the ground.\n23b | 154° vs 165° | The knee of the raised leg is bent rather than extended, necessitating a full straightening of the leg during the kick."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P05T03C02G11D02S01",
+  "text":"23a | raised leg is below horizontal level | The kicking leg must be lifted until the thigh is at least parallel to the ground to ensure proper height and power.\n23b | the raised leg is bent | The knee of the kicking leg should be fully extended to maximize reach and maintain the structural integrity of the strike."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P12T03C03G11D02S01",
+  "text":"23a | raised leg is below horizontal level | The kicking leg must be lifted higher than the horizontal plane to ensure proper extension and power, so raise the leg until it clears the horizontal line.\n23b | the raised leg is bent | The kicking leg should be fully extended to maximize reach and form, so straighten the knee completely during the kick."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P01T02C07G11D01S02",
+  "text":"23a | -11° vs 0° | The raised leg is positioned below the horizontal level, which requires the leg to be lifted at least parallel to the ground.\n23b | 154° vs 165° | The knee of the raised leg is bent rather than extended, necessitating a straighter leg to meet the required angle."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P07T02C04G11D01S01",
+  "text":"23a | raised leg is below horizontal level | The kicking leg must be lifted higher than the horizontal plane to ensure proper extension and power, so raise the leg until it clears the horizontal line.\n23b | the raised leg is bent | The knee of the kicking leg should remain straight to maximize reach and stability, so extend the leg fully without bending the knee."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P06T03C01G11D02S01",
+  "text":"23a | raised leg is below horizontal level | The kicking leg must be lifted until the thigh is at least parallel to the ground to ensure proper height and power.\n23b | the raised leg is bent | The knee of the kicking leg should be fully extended to maximize reach and maintain the structural integrity of the strike."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P03T02C09G11D02S01",
+  "text":"23a | -12° vs 0° | The raised leg is positioned below the horizontal level, which requires the leg to be lifted at least parallel to the ground to maintain proper form.\n23b | 156° vs 165° | The knee of the raised leg is bent rather than extended, necessitating a straighter leg to ensure the kick is delivered with full extension."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P03T02C03G11D01S01",
+  "text":"23a | raised leg is below horizontal level | The kicking leg must be lifted until the thigh is at least parallel to the ground to ensure proper power generation and body alignment.\n23b | the raised leg is bent | The knee of the kicking leg should be fully extended to maximize reach and maintain the structural integrity of the strike."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P06T03C01G11D01S01",
+  "text":"23a | -9° vs 0° | The raised leg is positioned below the horizontal level, which requires the leg to be lifted at least to a parallel position to maintain proper form.\n23b | 157° vs 165° | The knee of the raised leg is bent rather than extended, necessitating a straighter leg to ensure the kick is delivered with correct power and alignment."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P01T02C07G12D02S02",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so you should lower your center of gravity to keep the thigh within this range.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body's weight and generate power, so you need to relax the rear knee to achieve the required flexion."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P03T02C15G12D01S01",
+  "text":"50b | rear leg is obviously bent | In a proper bow stance, the rear leg should remain relatively straight to maintain stability, so you must ensure the knee does not bend excessively during the movement."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P07T02C02G12D01S01",
+  "text":"50a | front thigh angle exceeds 45 degrees | The front thigh is raised too high in the bow stance, so you must lower the hip to keep the thigh between horizontal and 45 degrees above horizontal.\n50b | rear knee is too straight | The rear leg is not sufficiently bent in the bow stance, so you need to relax the rear knee to maintain the correct posture."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P03T02C13G12D01S02",
+  "text":"50b | rear leg is obviously bent | In a proper bow stance, the rear leg should remain relatively straight to maintain stability, so you must ensure the knee does not bend excessively during the movement."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P12T03C02G12D02S01",
+  "text":"50a | front thigh angle exceeds 45 degrees | The front thigh is raised too high in the bow stance, so you must lower the hip to keep the thigh between horizontal and 45 degrees above horizontal.\n50b | rear knee is too straight | The rear leg is not sufficiently bent in the bow stance, so you should relax the rear knee to maintain the correct posture."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P03T02C15G12D01S02",
+  "text":"50b | rear leg is obviously bent | In a proper bow stance, the rear leg should remain relatively straight to maintain stability, so you must ensure the knee does not bend excessively during the movement."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P04T02C03G12D01S02",
+  "text":"50a | front thigh angle exceeds 45 degrees | The front thigh is raised too high in the bow stance, so you must lower it to remain between horizontal and 45 degrees above horizontal.\n50b | rear knee is too straight | The rear leg is not sufficiently bent in the bow stance, so you must increase the bend to ensure the knee is clearly flexed."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P03T02C11G12D01S01",
+  "text":"50b | rear leg is obviously bent | In a proper bow stance, the rear leg should be relatively straight to maintain stability, so you must extend the rear knee further to avoid it being visibly bent."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P12T02C02G12D02S02",
+  "text":"50a | front thigh angle exceeds 45 degrees | The front thigh is raised too high in the bow stance, which should be kept between horizontal and 45 degrees above horizontal to maintain proper structure.\n50b | rear knee is too straight | The rear leg is not sufficiently bent in the bow stance, as it should remain obviously flexed to support the body weight correctly."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P04T02C03G12D02S01",
+  "text":"50a | front thigh angle exceeds 45 degrees | The front thigh is raised too high in the bow stance, so it should be lowered to remain between horizontal and 45 degrees above horizontal.\n50b | rear knee is too straight | The rear leg is not sufficiently bent in the bow stance, so it should be flexed more to stay below the 15-degree bend limit."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P01T02C04G13D02S02",
+  "text":"50a | front thigh angle exceeds 45 degrees | The front thigh is too vertical for a proper bow stance and should be lowered to maintain an angle between horizontal and 45 degrees above horizontal.\n50b | rear knee is too straight | The rear leg is not sufficiently bent to maintain the correct bow stance structure and should be flexed more to keep the knee below the 165-degree limit."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P04T03C02G13D02S01",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so you should lower your center of gravity to reduce the front thigh angle.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body weight and generate power, so you need to increase the bend in the rear knee."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P02T02C06G13D02S02",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so you should lower your center of gravity slightly to reduce the angle.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body weight and generate power, so you need to relax the rear knee to achieve the correct flexion."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P04T03C01G13D01S01",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so lower the front knee to stay within the correct range.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body weight and generate power, so increase the bend in the rear knee to meet the required limit."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P06T03C02G13D02S01",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so you should lower your center of gravity to reduce the angle.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body weight and generate power, so you need to increase the bend in the rear knee."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P07T02C02G13D02S01",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so lower the front knee to stay within the correct range.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body weight and generate power, so increase the bend in the rear knee to meet the required limit."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P10T03C04G13D01S01",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so lower the front knee to stay within the correct range.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body weight and generate power, so increase the bend in the rear knee to achieve the required angle."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P03T02C11G13D02S02",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so you should relax the front knee slightly to lower the thigh angle.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body weight and generate power, so you need to bend the rear knee more to achieve the required angle."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P03T02C01G13D01S02",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so you should lower your center of gravity slightly to reduce the angle.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body weight and generate power, so you need to relax the rear knee to achieve the required flexion."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"en",
+  "clip":"P01T02C07G13D01S02",
+  "text":"50a | front thigh angle exceeds 45 degrees | In a bow stance, the front thigh must remain between horizontal and 45 degrees above horizontal to maintain proper structure, so lower the hip to reduce the thigh angle.\n50b | rear knee is too straight | In a bow stance, the rear leg should be obviously bent to support the body weight and generate power, so increase the bend in the rear knee."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P05T03C02G08D01S01",
+  "text":"50a | 前腿大腿角度超出上限 | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲不足 | 弓步后腿膝盖弯曲不够，应伸直后腿膝关节使其角度达到规定界限"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P03T03C03G08D01S01",
+  "text":"50a | 前腿大腿角度超出允许范围 | 弓步前腿大腿角度过大，应调整步幅使大腿处于水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲程度不足 | 弓步后腿明显弯曲，应蹬直后腿膝关节以符合弓步规范"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P07T03C01G08D01S01",
+  "text":"50a | 前腿大腿角度超出上限 | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲不足 | 弓步后腿膝盖未充分伸直，应蹬直后腿使膝关节角度接近完全伸展"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P05T02C02G08D01S02",
+  "text":"50a | 前腿大腿角度超出上限 | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲程度不足 | 弓步后腿膝盖弯曲过多，应伸直后腿使其接近完全伸展状态"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P01T02C05G08D02S02",
+  "text":"50a | 前腿大腿角度超出上限 | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲不足 | 弓步后腿膝盖弯曲不够，应伸直后腿使其接近完全伸展状态"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P11T03C01G08D02S01",
+  "text":"50a | 前腿大腿角度超出规定范围 | 弓步前腿大腿角度过大，应调整步幅使大腿处于水平至水平以上四十五度之间\n50b | 后腿膝关节弯曲程度不足 | 弓步后腿明显弯曲，需伸直后腿膝关节以符合弓步姿态要求"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P11T02C01G08D01S02",
+  "text":"50a | 前腿大腿角度超出上限 | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲不足 | 弓步后腿膝盖未充分伸直，需向后延伸腿部使膝关节更加挺直"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P12T03C01G08D02S01",
+  "text":"50a | 前腿大腿角度超出规定范围 | 弓步前腿大腿角度过大，应调整重心使大腿处于水平至水平以上四十五度的范围内\n50b | 后腿膝关节弯曲程度不足 | 弓步后腿明显弯曲，应蹬直后腿膝关节以符合弓步姿态要求"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P09T03C01G08D02S02",
+  "text":"50a | 前腿大腿角度超出上限 | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲不足 | 弓步后腿膝盖未充分伸直，需蹬直后腿使膝关节角度达到标准界限"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P03T02C02G08D02S01",
+  "text":"50a | 前腿大腿角度超出允许范围 | 弓步前腿大腿角度过大，应调整步幅使大腿处于水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲程度不足 | 弓步后腿明显弯曲，应蹬直后腿膝关节以符合弓步姿态要求"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P06T02C02G09D02S01",
+  "text":"26 | 提膝未过腰 | 提膝时膝盖高度未达到腰部水平，应继续向上提升大腿直至膝部高于腰部"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P12T03C01G09D02S01",
+  "text":"26 | 提膝未过腰 | 提膝时膝盖高度未达到腰部水平，应继续向上提升大腿直至膝部高于腰部"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P10T02C01G09D02S02",
+  "text":"26 | 提膝未过腰 | 提膝时膝盖高度未达到腰部水平，应继续向上提升大腿直至膝部高于腰部"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P08T02C03G09D01S02",
+  "text":"26 | 提膝未过腰 | 提膝时膝盖高度未达到腰部水平，应继续向上提升大腿直至膝部高于腰部"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P04T02C03G09D02S02",
+  "text":"26 | 提膝未过腰 | 提膝时膝盖高度未达到腰部水平，应继续向上提升大腿直至膝部高于腰部"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P03T03C01G09D01S01",
+  "text":"26 | 提膝未过腰 | 提膝时膝盖高度未达到腰部水平，应继续向上提升大腿直至膝部高于腰部"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P04T03C01G09D02S01",
+  "text":"26 | 提膝未过腰 | 提膝时膝盖高度未达到腰部水平，应继续向上提升大腿直至膝部高于腰部"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P11T02C02G09D02S01",
+  "text":"26 | 提膝未过腰 | 提膝时膝盖高度未达到腰部水平，应继续向上提升大腿直至膝部高于腰部"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P01T02C03G09D02S01",
+  "text":"26 | 提膝未过腰 | 提膝时膝盖高度未达到腰部水平，应继续向上提升大腿直至膝部高于腰部"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P03T02C14G09D02S02",
+  "text":"26 | 提膝未过腰 | 提膝时膝盖高度未达到腰部水平，应继续向上提升大腿直至膝部高于腰部"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P10T03C01G10D02S01",
+  "text":"50a | 前腿大腿角度超出上限 | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲不足 | 弓步后腿膝盖未充分伸直，需蹬直后腿使膝关节达到完全伸展状态"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P03T02C12G10D01S01",
+  "text":"50b | 后腿膝关节弯曲角度不足 | 弓步后腿应保持接近伸直的状态，练习时需加强后腿蹬地意识，使膝关节尽量伸直以符合规范"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P02T02C09G10D01S02",
+  "text":"50a | 前腿大腿角度超出允许范围 | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲程度不足 | 弓步后腿膝盖未充分伸直，需将后腿蹬直以符合动作规范"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P06T03C02G10D02S01",
+  "text":"50a | 前腿大腿角度超出允许范围 | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度之间\n50b | 后腿膝关节弯曲程度不足 | 弓步后腿膝盖弯曲不够，需伸直后腿膝关节以符合弓步后腿明显伸直的要求"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P07T02C01G10D02S01",
+  "text":"50a | 前腿大腿角度超出允许范围 | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度的范围内\n50b | 后腿膝关节弯曲程度不足 | 弓步后腿膝盖弯曲不够，应伸直后腿膝关节使其角度达到规定界限"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P05T02C04G10D01S02",
+  "text":"50a | 前腿大腿角度超出允许范围 | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度的范围内\n50b | 后腿膝关节弯曲程度不足 | 弓步后腿膝盖弯曲不够，应伸直后腿使其膝关节角度达到规定界限"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P02T02C09G10D02S01",
+  "text":"50a | 前腿大腿角度超出允许范围 | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲程度不足 | 弓步后腿膝盖未充分伸直，需蹬直后腿使膝关节角度达到标准界限"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P10T02C03G10D02S02",
+  "text":"50a | 前腿大腿角度超出允许范围 | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度的范围内\n50b | 后腿膝关节弯曲程度不足 | 弓步后腿膝盖弯曲不够，应伸直后腿膝关节使其角度达到规定界限"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P10T03C01G10D01S01",
+  "text":"50a | 前腿大腿角度超出允许范围 | 弓步前腿大腿未保持在水平至水平以上四十五度的范围内，应调整髋部位置使大腿角度符合规范\n50b | 后腿膝关节弯曲程度不足 | 弓步后腿明显弯曲，应伸直膝关节以符合弓步后腿的形态要求"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P06T02C01G10D01S02",
+  "text":"50a | 前腿大腿角度超出上限 | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲不足 | 弓步后腿膝盖未充分伸直，需蹬直后腿使膝关节完全伸展"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P03T02C15G11D01S01",
+  "text":"23a | 上举腿低于水平 | 上举时腿部高度不足，应继续向上延伸直至达到水平位置\n23b | 上举腿未伸直 | 上举时膝关节弯曲，应完全伸直腿部"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P11T02C05G11D01S02",
+  "text":"23a | 上举腿低于水平 | 上举的腿没有达到水平高度，应继续向上延伸直至大腿与地面平行\n23b | 上举腿未伸直 | 上举腿的膝关节存在弯曲，需将腿部完全绷直以符合规范"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P05T03C02G11D02S01",
+  "text":"23a | 上举腿低于水平 | 上举的腿没有达到水平高度，应继续向上延伸直至大腿与地面平行\n23b | 上举腿未伸直 | 上举腿的膝关节未完全伸直，需放松腿部肌肉使膝盖充分蹬直"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P12T03C03G11D02S01",
+  "text":"23a | 上举腿低于水平 | 上举时腿部高度不足，应继续向上延伸直至达到水平位置\n23b | 上举腿未伸直 | 上举时膝关节未完全锁死，需用力蹬直膝盖以消除弯曲"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P01T02C07G11D01S02",
+  "text":"23a | 上举腿低于水平 | 上举的腿没有达到水平高度，应继续向上延伸直至大腿与地面平行\n23b | 上举腿未伸直 | 上举腿的膝关节存在弯曲，需保持腿部完全挺直以符合规范"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P07T02C04G11D01S01",
+  "text":"23a | 上举腿低于水平 | 上举的腿没有达到水平高度，应继续向上延伸直至大腿与地面平行\n23b | 上举腿未伸直 | 上举腿的膝关节未完全伸直，需放松腿部肌肉使膝盖充分蹬直"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P06T03C01G11D02S01",
+  "text":"23a | 上举腿低于水平 | 上举时腿部高度不足，应继续向上延伸直至达到水平位置\n23b | 上举腿未伸直 | 上举时膝关节未完全绷直，需进一步蹬直腿部以消除弯曲"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P03T02C09G11D02S01",
+  "text":"23a | 上举腿低于水平 | 上举时腿部高度不足，应继续向上延伸直至达到水平位置\n23b | 上举腿未伸直 | 上举时膝关节弯曲，应完全伸直腿部"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P03T02C03G11D01S01",
+  "text":"23a | 上举腿低于水平 | 上举时腿部高度不足，应继续向上延伸直至达到水平位置\n23b | 上举腿未伸直 | 上举时膝关节弯曲，应完全伸直腿部"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P06T03C01G11D01S01",
+  "text":"23a | 上举腿低于水平 | 上举的腿没有达到水平高度，应继续向上延伸直至大腿与地面平行\n23b | 上举腿未伸直 | 上举腿的膝关节未完全伸直，需放松腿部肌肉使膝盖充分蹬直"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P01T02C07G12D02S02",
+  "text":"50a | 前腿大腿角度超出规定范围 | 弓步前腿大腿角度过大，应调整步幅使大腿处于水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲程度不足 | 弓步后腿明显弯曲，应蹬直后腿膝关节以符合弓步规范"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P03T02C15G12D01S01",
+  "text":"50b | 后腿膝关节弯曲角度不足 | 弓步后腿应保持接近伸直的状态，练习时需加强后腿蹬地意识，使膝关节尽量伸直以符合规范"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P07T02C02G12D01S01",
+  "text":"50a | 前腿大腿角度超出允许范围 | 弓步前腿大腿角度过大，应调整步幅使大腿处于水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲程度不足 | 弓步后腿明显弯曲，应蹬直后腿膝关节以符合弓步规范"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P03T02C13G12D01S02",
+  "text":"50b | 后腿膝关节弯曲角度不足 | 弓步后腿应保持接近伸直的状态，练习时需加强后腿蹬地意识，使膝关节尽量伸直以符合规范"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P12T03C02G12D02S01",
+  "text":"50a | 前腿大腿角度超出允许范围 | 弓步前腿大腿角度过大，应调整步幅使大腿处于水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲程度不足 | 弓步后腿明显弯曲，应蹬直后腿膝关节以符合弓步规范"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P03T02C15G12D01S02",
+  "text":"50b | 后腿膝关节弯曲角度不足 | 弓步后腿应保持接近伸直的状态，练习时需加强后腿蹬地意识，使膝关节尽量伸直以符合规范"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P04T02C03G12D01S02",
+  "text":"50a | 前腿大腿角度超出允许范围 | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度的范围内\n50b | 后腿膝关节弯曲程度不足 | 弓步后腿明显弯曲，应伸直后腿膝关节以符合弓步姿态要求"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P03T02C11G12D01S01",
+  "text":"50b | 后腿膝关节弯曲角度不足 | 弓步后腿应保持接近伸直的状态，练习时需加强后腿蹬地意识，使膝关节尽量伸直以符合规范"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P12T02C02G12D02S02",
+  "text":"50a | 前腿大腿角度超出允许范围 | 弓步前腿大腿角度过大，应调整步幅使大腿处于水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲程度不足 | 弓步后腿明显弯曲，应蹬直后腿膝关节以符合弓步规范"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P04T02C03G12D02S01",
+  "text":"50a | 前腿大腿角度超出允许范围 | 弓步前腿大腿角度过大，应调整步幅使大腿处于水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲程度不足 | 弓步后腿明显弯曲，应蹬直后腿膝关节以符合弓步规范"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P01T02C04G13D02S02",
+  "text":"50a | 前腿大腿角度超出上限 | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲不足 | 弓步后腿膝盖未充分伸直，应蹬直后腿使膝关节角度达到规定界限"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P04T03C02G13D02S01",
+  "text":"50a | 前腿大腿角度超出规定范围 | 弓步前腿大腿未保持在水平至水平以上四十五度的范围内，应调整髋部位置使大腿角度符合规范\n50b | 后腿膝关节弯曲程度不足 | 弓步后腿明显弯曲，应伸直膝关节以符合弓步后腿的形态要求"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P02T02C06G13D02S02",
+  "text":"50a | 前腿大腿角度超出上限 | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲不足 | 弓步后腿膝盖未充分伸直，需蹬直后腿使膝关节角度达到标准界限"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P04T03C01G13D01S01",
+  "text":"50a | 前腿大腿角度超出上限 | 弓步前腿大腿抬得过高，应下沉调整至水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲不足 | 弓步后腿膝盖未充分伸直，需蹬直腿部使膝关节角度达到标准界限"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P06T03C02G13D02S01",
+  "text":"50a | 前腿大腿角度超出上限 | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲不足 | 弓步后腿膝盖未充分伸直，需蹬直后腿使膝关节角度达到标准界限"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P07T02C02G13D02S01",
+  "text":"50a | 前腿大腿角度超出上限 | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲不足 | 弓步后腿膝盖未充分伸直，应蹬直后腿使膝关节角度达到规定界限"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P10T03C04G13D01S01",
+  "text":"50a | 前腿大腿角度超出上限 | 弓步前腿大腿抬得过高，应下沉调整至水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲不足 | 弓步后腿膝盖未充分伸直，需蹬直腿部使膝关节角度接近完全伸展"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P03T02C11G13D02S02",
+  "text":"50a | 前腿大腿角度超出上限 | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲不足 | 弓步后腿膝盖未充分伸直，需蹬直后腿使膝关节完全伸展"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P03T02C01G13D01S02",
+  "text":"50a | 前腿大腿角度超出上限 | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲程度不足 | 弓步后腿膝盖弯曲不够，需伸直后腿膝关节以符合弓步后腿明显伸直的要求"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"evidence",
+  "lang":"zh",
+  "clip":"P01T02C07G13D01S02",
+  "text":"50a | 前腿大腿角度超出上限 | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度范围内\n50b | 后腿膝关节弯曲不足 | 弓步后腿膝盖未充分伸直，应蹬直后腿使膝关节角度达到规定界限"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P05T03C02G08D01S01",
+  "text":"50a | measured 59°, above the allowed range; allowed 0° to 45° | 59° is too high for a bow stance, so you must lower your front thigh to stay between horizontal and 45 degrees above horizontal.\n50b | measured 153°, below the limit; limit 165° | 153° indicates the rear knee is too bent, so you need to straighten the rear leg to ensure it is not obviously bent.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P03T03C03G08D01S01",
+  "text":"50a | measured 50°, above the allowed range; allowed 0° to 45° | 50a: the front thigh is too vertical in the bow stance and should be lowered to fall between horizontal and 45 degrees above horizontal.\n50b | measured 152°, below the limit; limit 165° | 152°: the rear knee is bent too sharply in the bow stance and should be straightened to approach the limit of 165 degrees.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P07T03C01G08D01S01",
+  "text":"50a | measured 57°, above the allowed range; allowed 0° to 45° | 57° is too high for a proper bow stance, so you must lower your front thigh to stay between horizontal and 45 degrees above horizontal.\n50b | measured 157°, below the limit; limit 165° | 157° indicates the rear knee is bent too much, so you need to straighten the rear leg to ensure it is not obviously bent.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P05T02C02G08D01S02",
+  "text":"50a | measured 60°, above the allowed range; allowed 0° to 45° | 60° is too high for a proper bow stance, so you must lower your front thigh to fall within the horizontal to 45-degree range.\n50b | measured 154°, below the limit; limit 165° | 154° indicates the rear knee is bent too sharply, so you need to straighten the rear leg to approach the required 165° extension.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P01T02C05G08D02S02",
+  "text":"50a | measured 52°, above the allowed range; allowed 0° to 45° | 52° is too high for a proper bow stance where the front thigh should be between horizontal and 45 degrees above horizontal, so lower the front knee to stay within the correct angle.\n50b | measured 150°, below the limit; limit 165° | 150° indicates the rear knee is too bent for a stable bow stance where the rear leg should be obviously straight, so extend the rear leg further to approach full extension.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P11T03C01G08D02S01",
+  "text":"50a | measured 64°, above the allowed range; allowed 0° to 45° | 0° to 45° above horizontal; the front thigh is too vertical and must be lowered to fall within the horizontal to 45-degree range to maintain proper bow stance structure.\n50b | measured 156°, below the limit; limit 165° | 165°; the rear knee is bent too sharply and must be straightened further to approach full extension while keeping the leg stable.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P11T02C01G08D01S02",
+  "text":"50a | measured 63°, above the allowed range; allowed 0° to 45° | 0° to 45° is the correct range for the front thigh in a bow stance, so you must lower your front knee to stay within this angle.\n50b | measured 158°, below the limit; limit 165° | 165° is the required limit for the rear knee in a bow stance, so you must straighten your rear leg to reach this angle.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P12T03C01G08D02S01",
+  "text":"50a | measured 60°, above the allowed range; allowed 0° to 45° | 0° to 45° above horizontal; the front thigh is too vertical and must be lowered to fall within the horizontal to 45-degree range to maintain proper bow stance structure.\n50b | measured 153°, below the limit; limit 165° | 165° or more; the rear knee is bent too sharply and must be straightened further to ensure the leg is sufficiently extended for a stable bow stance.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P09T03C01G08D02S02",
+  "text":"50a | measured 55°, above the allowed range; allowed 0° to 45° | 55° is too high for a proper bow stance where the front thigh should be between horizontal and 45 degrees above horizontal, so lower the front knee to stay within the correct angle.\n50b | measured 152°, below the limit; limit 165° | 152° indicates the rear knee is too bent for a stable bow stance where the rear leg should be straighter, so extend the rear leg to approach the required limit.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P03T02C02G08D02S01",
+  "text":"50a | measured 50°, above the allowed range; allowed 0° to 45° | 50a: the front thigh is too vertical and must be lowered to fall between horizontal and 45 degrees above horizontal to maintain proper bow stance alignment.\n50b | measured 149°, below the limit; limit 165° | 149°: the rear knee is bent too sharply and must be straightened to approach the limit of 165° to ensure the rear leg is not obviously bent.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P06T02C02G09D02S01",
+  "text":"26 | measured: knee 4.8% of body height below waist level; limit 0% |  The raised knee is not above waist level, so you must lift the knee higher to ensure it clears the waist height.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P12T03C01G09D02S01",
+  "text":"26 | measured: knee 2.8% of body height below waist level; limit 0% | 2.8% of body height below waist level; the raised knee must be lifted directly above the waist level to maintain proper alignment and power generation.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P10T02C01G09D02S02",
+  "text":"26 | measured: knee 3.7% of body height below waist level; limit 0% |  The raised knee is not above waist level, so you must lift the knee higher to ensure it clears the waist height.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P08T02C03G09D01S02",
+  "text":"26 | measured: knee 3.8% of body height below waist level; limit 0% |  the raised knee is not above waist level, so you must lift the knee higher to ensure it clears the waist height.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P04T02C03G09D02S02",
+  "text":"26 | measured: knee 6.4% of body height below waist level; limit 0% | 6.4% of body height below waist level; the raised knee must be lifted higher to ensure it is at or above waist level.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P03T03C01G09D01S01",
+  "text":"26 | measured: knee 3.5% of body height below waist level; limit 0% |  The raised knee is not above waist level, so you must lift the knee higher to ensure it clears the waist height.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P04T03C01G09D02S01",
+  "text":"26 | measured: knee 8.8% of body height below waist level; limit 0% | 8.8% of body height below waist level; the raised knee must be lifted to at least waist level to maintain proper balance and structure in the Golden Rooster stance.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P11T02C02G09D02S01",
+  "text":"26 | measured: knee 8.0% of body height below waist level; limit 0% | 8.0% of body height below waist level; the raised knee must be lifted to at least waist level to maintain proper balance and structure in the Golden Rooster stance.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P01T02C03G09D02S01",
+  "text":"26 | measured: knee 2.4% of body height below waist level; limit 0% | 2.4% of body height below waist level; the raised knee must be lifted higher to ensure it is at or above waist level.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P03T02C14G09D02S02",
+  "text":"26 | measured: knee 4.2% of body height below waist level; limit 0% |  The raised knee is not above waist level, so you must lift the knee higher to ensure it clears the waist height.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P10T03C01G10D02S01",
+  "text":"50a | measured 52°, above the allowed range; allowed 0° to 45° | 52° is too high for a proper bow stance where the front thigh should be between horizontal and 45 degrees above horizontal, so lower the front knee slightly to stay within the correct angle.\n50b | measured 156°, below the limit; limit 165° | 156° indicates the rear knee is too bent for a stable bow stance where the rear leg should be obviously straighter, so extend the rear leg further to approach the required limit.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P03T02C12G10D01S01",
+  "text":"50b | measured 151°, below the limit; limit 165° | 151° is below the required 165° limit for the rear leg in a bow stance, meaning the rear knee is too bent and should be straightened to maintain proper alignment.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P02T02C09G10D01S02",
+  "text":"50a | measured 46°, above the allowed range; allowed 0° to 45° | 0° to 45° is the correct range for the front thigh in a bow stance, so you must lower your front knee slightly to ensure the thigh angle does not exceed 45 degrees.\n50b | measured 154°, below the limit; limit 165° | 165° is the required limit for the rear knee in a bow stance, so you must straighten your rear leg further to avoid it being obviously bent.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P06T03C02G10D02S01",
+  "text":"50a | measured 56°, above the allowed range; allowed 0° to 45° | 56° is too high for a proper bow stance where the front thigh should be between horizontal and 45 degrees above horizontal, so lower the front knee to stay within the correct angle.\n50b | measured 153°, below the limit; limit 165° | 153° indicates the rear knee is too bent for a stable bow stance where the rear leg should be straighter, so extend the rear leg to approach the required limit.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P07T02C01G10D02S01",
+  "text":"50a | measured 56°, above the allowed range; allowed 0° to 45° | 56° is too high for a proper bow stance where the front thigh should be between horizontal and 45 degrees above horizontal, so lower the front knee to stay within the correct angle.\n50b | measured 155°, below the limit; limit 165° | 155° indicates the rear knee is too bent for a stable bow stance where the rear leg should be straighter, so extend the rear leg to approach the required limit.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P05T02C04G10D01S02",
+  "text":"50a | measured 56°, above the allowed range; allowed 0° to 45° | 56° is too high for a proper bow stance where the front thigh should remain between horizontal and 45 degrees above horizontal, so lower the front knee to stay within the correct angle.\n50b | measured 154°, below the limit; limit 165° | 154° indicates the rear knee is too bent for a stable bow stance where the rear leg should be straighter, so extend the rear leg to approach the required limit.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P02T02C09G10D02S01",
+  "text":"50a | measured 46°, above the allowed range; allowed 0° to 45° | 0° to 45° is the correct range for the front thigh in a bow stance, so you must lower your front knee slightly to ensure the thigh angle does not exceed 45 degrees.\n50b | measured 151°, below the limit; limit 165° | 165° is the required limit for the rear knee in a bow stance, so you must straighten your rear leg further to avoid it being obviously bent.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P10T02C03G10D02S02",
+  "text":"50a | measured 53°, above the allowed range; allowed 0° to 45° | 53° is too high for a proper bow stance where the front thigh should remain between horizontal and 45 degrees above horizontal, so lower the front knee to stay within the correct angle.\n50b | measured 156°, below the limit; limit 165° | 156° indicates the rear knee is bent too much in a bow stance where the rear leg should be straighter, so extend the rear leg further to approach the required limit.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P10T03C01G10D01S01",
+  "text":"50a | measured 49°, above the allowed range; allowed 0° to 45° | 0° to 45° is the correct range for the front thigh in a bow stance, so you must lower your front knee to stay within this angle.\n50b | measured 154°, below the limit; limit 165° | 165° is the required limit for the rear knee in a bow stance, so you must straighten your rear leg to avoid it being obviously bent.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P06T02C01G10D01S02",
+  "text":"50a | measured 51°, above the allowed range; allowed 0° to 45° | 51° is above the allowed range; the front thigh must be lowered to fall between horizontal and 45 degrees above horizontal to maintain a proper bow stance.\n50b | measured 154°, below the limit; limit 165° | 154° is below the limit; the rear leg must be straightened so the knee is not obviously bent, aiming for a more extended position.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P03T02C15G11D01S01",
+  "text":"23a | measured -10°, below the limit; limit 0° |  The raised leg is positioned below the horizontal level, which requires lifting the leg higher so that the thigh is at least parallel to the ground.\n23b | measured 156°, below the limit; limit 165° |  The knee of the raised leg is bent rather than extended, necessitating a straightening of the leg to achieve a fully extended kick.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P11T02C05G11D01S02",
+  "text":"23a | measured -26°, below the limit; limit 0° | 26a: the raised leg is below horizontal level, so you must lift your leg higher until the thigh is at least parallel to the ground.\n23b | measured 154°, below the limit; limit 165° | 154°: the raised leg is bent, so you must extend your knee further to straighten the leg as much as possible without locking it.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P05T03C02G11D02S01",
+  "text":"23a | measured -26°, below the limit; limit 0° | 26a: the raised leg is below horizontal level, so you must lift your leg higher until the thigh is at least parallel to the ground.\n23b | measured 155°, below the limit; limit 165° | 155°: the raised leg is bent, so you need to extend your knee further to straighten the leg more fully.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P12T03C03G11D02S01",
+  "text":"23a | measured -6°, below the limit; limit 0° |  The raised leg is positioned below the horizontal level, which requires lifting the leg until it is at least parallel to the ground.\n23b | measured 152°, below the limit; limit 165° |  The knee of the raised leg is bent too sharply, necessitating a straighter lift to ensure the leg is sufficiently extended.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P01T02C07G11D01S02",
+  "text":"23a | measured -11°, below the limit; limit 0° |  The raised leg is positioned below the horizontal level, which requires lifting the leg higher so that the thigh is at least parallel to the ground.\n23b | measured 154°, below the limit; limit 165° |  The knee of the raised leg is bent rather than extended, necessitating a straightening of the leg to achieve a fully extended kick.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P07T02C04G11D01S01",
+  "text":"23a | measured -31°, below the limit; limit 0° |  The raised leg is positioned below the horizontal level, which requires lifting the leg higher so that the thigh is at least parallel to the ground.\n23b | measured 157°, below the limit; limit 165° |  The knee of the raised leg is bent rather than extended, necessitating a straightening of the leg to achieve a fully extended kick.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P06T03C01G11D02S01",
+  "text":"23a | measured -8°, below the limit; limit 0° | 8, the raised leg is positioned below the horizontal level and must be lifted higher to meet the standard.\n23b | measured 158°, below the limit; limit 165° | 158°, the knee of the raised leg is bent and should be extended further to approach a straighter position.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P03T02C09G11D02S01",
+  "text":"23a | measured -12°, below the limit; limit 0° |  The raised leg is positioned below the horizontal level, which requires lifting the leg higher so that the thigh is at least parallel to the ground.\n23b | measured 156°, below the limit; limit 165° |  The knee of the raised leg is bent rather than extended, necessitating a straightening of the leg to achieve a fully extended kick.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P03T02C03G11D01S01",
+  "text":"23a | measured -9°, below the limit; limit 0° |  The raised leg is positioned below the horizontal level, which requires lifting the leg until it is at least parallel to the ground.\n23b | measured 156°, below the limit; limit 165° |  The knee of the raised leg is bent rather than extended, necessitating a full extension of the leg to straighten the knee.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P06T03C01G11D01S01",
+  "text":"23a | measured -9°, below the limit; limit 0° |  The raised leg is positioned below the horizontal level, which requires lifting the leg until it is at least parallel to the ground.\n23b | measured 157°, below the limit; limit 165° |  The knee of the raised leg is bent rather than extended, necessitating a straightening of the leg to achieve a fully extended position.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P01T02C07G12D02S02",
+  "text":"50a | measured 53°, above the allowed range; allowed 0° to 45° | 53° is too high for a bow stance, so you must lower your front thigh to stay between horizontal and 45 degrees above horizontal.\n50b | measured 153°, below the limit; limit 165° | 153° indicates the rear knee is too bent, so you need to straighten the rear leg to ensure it is not obviously bent.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P03T02C15G12D01S01",
+  "text":"50b | measured 152°, below the limit; limit 165° | 152° is below the required 165° limit, indicating the rear leg is obviously bent and should be straightened to maintain proper bow stance structure.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P07T02C02G12D01S01",
+  "text":"50a | measured 53°, above the allowed range; allowed 0° to 45° | 53° is too high for a bow stance, so you must lower your front thigh to stay between horizontal and 45 degrees above horizontal.\n50b | measured 158°, below the limit; limit 165° | 158° indicates the rear knee is bent too much, so you need to straighten the rear leg to ensure it is not obviously bent.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P03T02C13G12D01S02",
+  "text":"50b | measured 149°, below the limit; limit 165° | 149° is below the required 165° limit for the rear leg in a bow stance, meaning the rear knee is bent too sharply and should be straightened to maintain proper alignment.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P12T03C02G12D02S01",
+  "text":"50a | measured 53°, above the allowed range; allowed 0° to 45° | 53° is too high for a proper bow stance where the front thigh should remain between horizontal and 45 degrees above horizontal, so lower the front hip to keep the thigh within the correct angle.\n50b | measured 154°, below the limit; limit 165° | 154° indicates the rear knee is bent too much in a bow stance where the rear leg should be straighter, so extend the rear leg further to approach the required limit.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P03T02C15G12D01S02",
+  "text":"50b | measured 149°, below the limit; limit 165° | 149° is below the required 165° limit, indicating the rear leg is obviously bent in the bow stance; to correct this, extend the rear leg further to straighten the knee and achieve the proper degree of extension.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P04T02C03G12D01S02",
+  "text":"50a | measured 50°, above the allowed range; allowed 0° to 45° | 50a: the front thigh is too high in the bow stance and should be lowered to fall between horizontal and 45 degrees above horizontal.\n50b | measured 154°, below the limit; limit 165° | 154°: the rear knee is too bent in the bow stance and should be straightened to approach the limit of 165 degrees.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P03T02C11G12D01S01",
+  "text":"50b | measured 150°, below the limit; limit 165° | 150° is below the required 165° limit for the rear leg in a bow stance, meaning the rear knee is too bent and should be straightened to maintain proper alignment.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P12T02C02G12D02S02",
+  "text":"50a | measured 54°, above the allowed range; allowed 0° to 45° | 54° is too high for a proper bow stance where the front thigh should remain between horizontal and 45 degrees above horizontal, so lower the front knee to stay within the correct angle.\n50b | measured 152°, below the limit; limit 165° | 152° indicates the rear knee is bent too sharply for a bow stance where the rear leg should be relatively straight, so extend the rear leg further to approach the required straightness.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P04T02C03G12D02S01",
+  "text":"50a | measured 47°, above the allowed range; allowed 0° to 45° | 0° to 45° is the correct range for the front thigh in a bow stance, so you must lower your front knee slightly to stay within the horizontal to 45-degree limit.\n50b | measured 151°, below the limit; limit 165° | 165° is the required angle for the rear leg in a bow stance, so you must straighten your rear knee further to avoid it being obviously bent.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P01T02C04G13D02S02",
+  "text":"50a | measured 56°, above the allowed range; allowed 0° to 45° | 56° is too high for a bow stance, so you must lower your front thigh to stay between horizontal and 45 degrees above horizontal.\n50b | measured 155°, below the limit; limit 165° | 155° indicates the rear knee is too bent, so you need to straighten the rear leg to ensure it is not obviously bent.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P04T03C02G13D02S01",
+  "text":"50a | measured 49°, above the allowed range; allowed 0° to 45° | 0° to 45° above horizontal; the front thigh is raised too high in the bow stance and should be lowered to fall within the horizontal to 45-degree range above horizontal.\n50b | measured 152°, below the limit; limit 165° | 165°; the rear knee is bent too sharply in the bow stance and must be straightened to approach the limit of 165 degrees.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P02T02C06G13D02S02",
+  "text":"50a | measured 48°, above the allowed range; allowed 0° to 45° | 0° to 45° is the correct range for the front thigh in a bow stance, so you must lower your front knee slightly to ensure the thigh angle does not exceed 45 degrees.\n50b | measured 152°, below the limit; limit 165° | 165° is the required limit for the rear knee in a bow stance, so you must straighten your rear leg further to avoid it being obviously bent.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P04T03C01G13D01S01",
+  "text":"50a | measured 51°, above the allowed range; allowed 0° to 45° | 51° is above the allowed range; the front thigh must be lowered to fall between horizontal and 45 degrees above horizontal to maintain a proper bow stance.\n50b | measured 155°, below the limit; limit 165° | 155° is below the limit; the rear leg must be straightened so the knee is not obviously bent, aiming for a more extended position.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P06T03C02G13D02S01",
+  "text":"50a | measured 56°, above the allowed range; allowed 0° to 45° | 56° is too high for a proper bow stance, so you must lower your front thigh to fall between horizontal and 45 degrees above horizontal.\n50b | measured 152°, below the limit; limit 165° | 152° indicates the rear knee is bent too sharply, so you need to straighten the rear leg to ensure it is not obviously bent.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P07T02C02G13D02S01",
+  "text":"50a | measured 56°, above the allowed range; allowed 0° to 45° | 56° is too high for a proper bow stance, so you must lower your front thigh to fall between horizontal and 45 degrees above horizontal.\n50b | measured 156°, below the limit; limit 165° | 156° indicates the rear knee is bent too sharply, so you need to straighten the rear leg to ensure it is not obviously bent.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P10T03C04G13D01S01",
+  "text":"50a | measured 52°, above the allowed range; allowed 0° to 45° | 52° is too high for a bow stance, so you must lower your front thigh to stay between horizontal and 45 degrees above horizontal.\n50b | measured 156°, below the limit; limit 165° | 156° indicates the rear knee is too bent, so you need to straighten the rear leg to ensure it is not obviously bent.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P03T02C11G13D02S02",
+  "text":"50a | measured 48°, above the allowed range; allowed 0° to 45° | 0° to 45° above horizontal; the front thigh is too upright and must be lowered to fall within the specified angle range for a proper bow stance.\n50b | measured 149°, below the limit; limit 165° | 165°; the rear knee is bent too sharply and must be extended further to approach full straightness as required in a bow stance.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P03T02C01G13D01S02",
+  "text":"50a | measured 47°, above the allowed range; allowed 0° to 45° |  In the bow stance, the front thigh is raised too high and should be lowered to remain between horizontal and 45 degrees above horizontal.\n50b | measured 153°, below the limit; limit 165° |  In the bow stance, the rear leg is too bent and must be straightened to ensure it is not obviously flexed.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"en",
+  "clip":"P01T02C07G13D01S02",
+  "text":"50a | measured 56°, above the allowed range; allowed 0° to 45° | 56° is too high for a bow stance, so you must lower your front thigh to stay between horizontal and 45 degrees above horizontal.\n50b | measured 156°, below the limit; limit 165° | 156° indicates the rear knee is too bent, so you need to straighten the rear leg to ensure it is not obviously bent.\nEnd."
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P05T03C02G08D01S01",
+  "text":"50a | 实测59°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度的范围内\n50b | 实测153°，低于界限；界限165° | 弓步后腿明显弯曲，应伸直后腿膝关节以符合弓步后腿明显伸直的要求\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P03T03C03G08D01S01",
+  "text":"50a | 实测50°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度范围内\n50b | 实测152°，低于界限；界限165° | 弓步后腿明显弯曲，应伸直后腿膝关节以符合弓步姿态\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P07T03C01G08D01S01",
+  "text":"50a | 实测57°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度范围内\n50b | 实测157°，低于界限；界限165° | 弓步后腿明显弯曲，应伸直后腿膝关节使其角度大于一百六十五度\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P05T02C02G08D01S02",
+  "text":"50a | 实测60°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应下沉调整使大腿处于水平至水平以上四十五度的范围内\n50b | 实测154°，低于界限；界限165° | 弓步后腿明显弯曲，需伸直腿部使膝关节角度达到规定界限\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P01T02C05G08D02S02",
+  "text":"50a | 实测52°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应下沉调整使大腿处于水平至水平以上四十五度范围内\n50b | 实测150°，低于界限；界限165° | 弓步后腿明显弯曲，需伸直腿部使膝关节角度达到规定界限\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P11T03C01G08D02S01",
+  "text":"50a | 实测64°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应下沉调整使大腿处于水平至水平以上四十五度的范围内\n50b | 实测156°，低于界限；界限165° | 弓步后腿明显弯曲，需伸直腿部使膝关节角度达到规定界限\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P11T02C01G08D01S02",
+  "text":"50a | 实测63°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度的范围内\n50b | 实测158°，低于界限；界限165° | 弓步后腿明显弯曲，应伸直后腿膝关节以符合弓步标准\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P12T03C01G08D02S01",
+  "text":"50a | 实测60°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度的范围内\n50b | 实测153°，低于界限；界限165° | 弓步后腿明显弯曲，应伸直后腿膝关节以符合弓步后腿明显伸直的要求\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P09T03C01G08D02S02",
+  "text":"50a | 实测55°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度的范围内\n50b | 实测152°，低于界限；界限165° | 弓步后腿明显弯曲，应伸直后腿膝关节以符合弓步姿态\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P03T02C02G08D02S01",
+  "text":"50a | 实测50°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度的范围内\n50b | 实测149°，低于界限；界限165° | 弓步后腿明显弯曲，应伸直后腿膝关节以符合弓步姿态\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P06T02C02G09D02S01",
+  "text":"26 | 实测膝部低于腰部，相差身高的4.8%；界限0% | 提膝时膝盖未超过腰部，应继续上抬直至膝盖高于腰部\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P12T03C01G09D02S01",
+  "text":"26 | 实测膝部低于腰部，相差身高的2.8%；界限0% | 提膝时膝盖未超过腰部，应继续向上提膝直至膝盖高于腰部\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P10T02C01G09D02S02",
+  "text":"26 | 实测膝部低于腰部，相差身高的3.7%；界限0% | 提膝时膝盖未超过腰部，应继续向上提起直至膝盖高于腰部\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P08T02C03G09D01S02",
+  "text":"26 | 实测膝部低于腰部，相差身高的3.8%；界限0% | 提膝时膝盖未超过腰部，应继续向上提膝直至膝盖高于腰部\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P04T02C03G09D02S02",
+  "text":"26 | 实测膝部低于腰部，相差身高的6.4%；界限0% | 提膝时膝盖未超过腰部，应继续上抬直至膝盖高于腰部\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P03T03C01G09D01S01",
+  "text":"26 | 实测膝部低于腰部，相差身高的3.5%；界限0% | 提膝时膝盖未超过腰部，应继续向上提膝直至膝盖高于腰部\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P04T03C01G09D02S01",
+  "text":"26 | 实测膝部低于腰部，相差身高的8.8%；界限0% | 提膝时膝盖未超过腰部，应继续向上提起直至膝盖高于腰部\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P11T02C02G09D02S01",
+  "text":"26 | 实测膝部低于腰部，相差身高的8.0%；界限0% | 提膝时膝盖未超过腰部，应继续向上提起直至膝盖高于腰部\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P01T02C03G09D02S01",
+  "text":"26 | 实测膝部低于腰部，相差身高的2.4%；界限0% | 提膝时膝盖未超过腰部，应继续向上提膝直至膝盖高于腰部\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P03T02C14G09D02S02",
+  "text":"26 | 实测膝部低于腰部，相差身高的4.2%；界限0% | 提膝时膝盖未超过腰部，应继续向上提膝直至膝盖高于腰部\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P10T03C01G10D02S01",
+  "text":"50a | 实测52°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度的范围内\n50b | 实测156°，低于界限；界限165° | 弓步后腿明显弯曲，应伸直后腿膝关节使其角度达到规定界限\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P03T02C12G10D01S01",
+  "text":"50b | 实测151°，低于界限；界限165° | 弓步后腿明显弯曲，应放松膝关节使腿部更直以接近伸直状态\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P02T02C09G10D01S02",
+  "text":"50a | 实测46°，高于允许范围；允许0°至45° | 弓步前腿大腿角度过大，应调整重心使大腿处于水平至水平以上四十五度范围内\n50b | 实测154°，低于界限；界限165° | 弓步后腿明显弯曲，需伸直腿部以符合弓步后腿膝关节接近直线的要求\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P06T03C02G10D02S01",
+  "text":"50a | 实测56°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度的范围内\n50b | 实测153°，低于界限；界限165° | 弓步后腿明显弯曲，应伸直后腿膝关节使其角度达到规定界限\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P07T02C01G10D02S01",
+  "text":"50a | 实测56°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度的范围内\n50b | 实测155°，低于界限；界限165° | 弓步后腿明显弯曲，应伸直后腿膝关节使其角度达到规定界限\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P05T02C04G10D01S02",
+  "text":"50a | 实测56°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度的范围内\n50b | 实测154°，低于界限；界限165° | 弓步后腿明显弯曲，应伸直后腿膝关节使其角度达到规定界限\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P02T02C09G10D02S01",
+  "text":"50a | 实测46°，高于允许范围；允许0°至45° | 弓步前腿大腿角度过大，应调整重心使大腿处于水平至水平以上四十五度范围内\n50b | 实测151°，低于界限；界限165° | 弓步后腿明显弯曲，需伸直后腿膝关节以符合弓步标准\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P10T02C03G10D02S02",
+  "text":"50a | 实测53°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应下沉调整使大腿处于水平至水平以上四十五度范围内\n50b | 实测156°，低于界限；界限165° | 弓步后腿明显弯曲，需伸直腿部使膝关节角度达到规定界限\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P10T03C01G10D01S01",
+  "text":"50a | 实测49°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应下沉调整使大腿处于水平至水平以上四十五度范围内\n50b | 实测154°，低于界限；界限165° | 弓步后腿明显弯曲，需伸直膝盖以符合弓步后腿基本伸直的要求\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P06T02C01G10D01S02",
+  "text":"50a | 实测51°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度的范围内\n50b | 实测154°，低于界限；界限165° | 弓步后腿明显弯曲，应伸直后腿膝关节使其角度达到规定界限\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P03T02C15G11D01S01",
+  "text":"23a | 实测-10°，低于界限；界限0° | 上举腿高度不足，应继续向上延伸直至达到水平位置\n23b | 实测156°，低于界限；界限165° | 上举腿膝关节未完全伸直，需进一步蹬直腿部\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P11T02C05G11D01S02",
+  "text":"23a | 实测-26°，低于界限；界限0° | 上举腿高度不足，应继续向上延伸直至达到水平位置\n23b | 实测154°，低于界限；界限165° | 上举腿膝关节未完全伸直，需进一步蹬直腿部\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P05T03C02G11D02S01",
+  "text":"23a | 实测-26°，低于界限；界限0° | 上举腿高度不足，应继续向上延伸直至达到水平位置\n23b | 实测155°，低于界限；界限165° | 上举腿膝关节未完全伸直，需进一步蹬直腿部\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P12T03C03G11D02S01",
+  "text":"23a | 实测-6°，低于界限；界限0° | 上举腿高度不足，应继续向上延伸直至达到水平位置\n23b | 实测152°，低于界限；界限165° | 上举腿膝关节未完全伸直，需进一步蹬直腿部\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P01T02C07G11D01S02",
+  "text":"23a | 实测-11°，低于界限；界限0° | 上举腿高度不足，应继续向上延伸直至达到水平位置\n23b | 实测154°，低于界限；界限165° | 上举腿膝关节未完全伸直，需进一步蹬直腿部\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P07T02C04G11D01S01",
+  "text":"23a | 实测-31°，低于界限；界限0° | 上举腿高度不足，应继续向上延伸直至达到水平位置\n23b | 实测157°，低于界限；界限165° | 上举腿膝关节未完全伸直，需进一步蹬直腿部\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P06T03C01G11D02S01",
+  "text":"23a | 实测-8°，低于界限；界限0° | 上举腿高度不足，应继续向上延伸直至达到水平位置\n23b | 实测158°，低于界限；界限165° | 上举腿膝关节未完全伸直，需进一步蹬直腿部\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P03T02C09G11D02S01",
+  "text":"23a | 实测-12°，低于界限；界限0° | 上举腿高度不足，应继续向上延伸直至达到水平位置\n23b | 实测156°，低于界限；界限165° | 上举腿膝关节未完全伸直，需进一步蹬直腿部\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P03T02C03G11D01S01",
+  "text":"23a | 实测-9°，低于界限；界限0° | 上举腿高度不足，应继续向上延伸直至达到水平位置\n23b | 实测156°，低于界限；界限165° | 上举腿膝关节未完全伸直，需进一步蹬直腿部\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P06T03C01G11D01S01",
+  "text":"23a | 实测-9°，低于界限；界限0° | 上举腿高度不足，应继续向上延伸直至达到水平位置\n23b | 实测157°，低于界限；界限165° | 上举腿膝关节未完全伸直，需进一步蹬直腿部\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P01T02C07G12D02S02",
+  "text":"50a | 实测53°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度的范围内\n50b | 实测153°，低于界限；界限165° | 弓步后腿明显弯曲，应伸直后腿膝关节以符合弓步后腿明显伸直的要求\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P03T02C15G12D01S01",
+  "text":"50b | 实测152°，低于界限；界限165° | 弓步后腿明显弯曲，应放松膝关节使腿部尽量伸直以符合弓步规范\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P07T02C02G12D01S01",
+  "text":"50a | 实测53°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度的范围内\n50b | 实测158°，低于界限；界限165° | 弓步后腿明显弯曲，应伸直后腿膝关节使其角度大于界限值\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P03T02C13G12D01S02",
+  "text":"50b | 实测149°，低于界限；界限165° | 弓步后腿明显弯曲，应放松膝部并蹬直以符合弓步规范\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P12T03C02G12D02S01",
+  "text":"50a | 实测53°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度的范围内\n50b | 实测154°，低于界限；界限165° | 弓步后腿明显弯曲，应伸直后腿膝关节以符合弓步后腿明显伸直的要求\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P03T02C15G12D01S02",
+  "text":"50b | 实测149°，低于界限；界限165° | 弓步后腿明显弯曲，应放松膝部并蹬直以符合弓步规范\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P04T02C03G12D01S02",
+  "text":"50a | 实测50°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度的范围内\n50b | 实测154°，低于界限；界限165° | 弓步后腿明显弯曲，应伸直后腿膝关节使其角度达到规定界限\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P03T02C11G12D01S01",
+  "text":"50b | 实测150°，低于界限；界限165° | 弓步后腿明显弯曲，应放松膝部并蹬直以接近伸直状态\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P12T02C02G12D02S02",
+  "text":"50a | 实测54°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度范围内\n50b | 实测152°，低于界限；界限165° | 弓步后腿明显弯曲，应伸直后腿膝关节以符合弓步后腿明显伸直的要求\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P04T02C03G12D02S01",
+  "text":"50a | 实测47°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度范围内\n50b | 实测151°，低于界限；界限165° | 弓步后腿明显弯曲，应伸直后腿膝关节以符合弓步标准\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P01T02C04G13D02S02",
+  "text":"50a | 实测56°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应降低前腿高度使其处于水平至水平以上四十五度的范围内\n50b | 实测155°，低于界限；界限165° | 弓步后腿明显弯曲，应伸直后腿膝关节以符合标准\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P04T03C02G13D02S01",
+  "text":"50a | 实测49°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应下沉调整使大腿处于水平至水平以上四十五度范围内\n50b | 实测152°，低于界限；界限165° | 弓步后腿明显弯曲，需伸直腿部使膝关节角度达到规定界限\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P02T02C06G13D02S02",
+  "text":"50a | 实测48°，高于允许范围；允许0°至45° | 弓步前腿大腿角度过大，应调整重心使大腿处于水平至水平以上四十五度范围内\n50b | 实测152°，低于界限；界限165° | 弓步后腿明显弯曲，需伸直后腿膝关节以符合弓步标准\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P04T03C01G13D01S01",
+  "text":"50a | 实测51°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应下沉调整使大腿处于水平至水平以上四十五度范围内\n50b | 实测155°，低于界限；界限165° | 弓步后腿明显弯曲，需伸直膝盖以符合弓步后腿基本伸直的要求\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P06T03C02G13D02S01",
+  "text":"50a | 实测56°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应下沉调整使大腿处于水平至水平以上四十五度的范围内\n50b | 实测152°，低于界限；界限165° | 弓步后腿明显弯曲，需伸直腿部使膝关节角度达到规定界限\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P07T02C02G13D02S01",
+  "text":"50a | 实测56°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应下沉调整使大腿处于水平至水平以上四十五度的范围内\n50b | 实测156°，低于界限；界限165° | 弓步后腿明显弯曲，需伸直腿部使膝关节角度达到规定界限\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P10T03C04G13D01S01",
+  "text":"50a | 实测52°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应下沉调整使大腿处于水平至水平以上四十五度范围内\n50b | 实测156°，低于界限；界限165° | 弓步后腿明显弯曲，需伸直腿部使膝关节角度达到规定界限\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P03T02C11G13D02S02",
+  "text":"50a | 实测48°，高于允许范围；允许0°至45° | 弓步前腿大腿角度过大，应调整重心使大腿处于水平至水平以上四十五度范围内\n50b | 实测149°，低于界限；界限165° | 弓步后腿明显弯曲，需伸直后腿膝关节以符合弓步标准\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P03T02C01G13D01S02",
+  "text":"50a | 实测47°，高于允许范围；允许0°至45° | 弓步前腿大腿角度过大，应调整重心使大腿处于水平至水平以上四十五度范围内\n50b | 实测153°，低于界限；界限165° | 弓步后腿明显弯曲，需伸直腿部以符合弓步后腿膝关节接近直线的要求\n完。"
+ },
+ {
+  "model":"qwen-9b",
+  "condition":"constrained",
+  "lang":"zh",
+  "clip":"P01T02C07G13D01S02",
+  "text":"50a | 实测56°，高于允许范围；允许0°至45° | 弓步前腿大腿抬得过高，应下沉调整使大腿处于水平至水平以上四十五度的范围内\n50b | 实测156°，低于界限；界限165° | 弓步后腿明显弯曲，需伸直腿部使膝关节角度达到规定界限\n完。"
+ }
+]

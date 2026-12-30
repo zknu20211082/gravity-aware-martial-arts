@@ -1,0 +1,12 @@
+﻿Dataset,Method,0°,2°,5°,10°,15°,20°,30°,Critical tilt (°) [95% CI]
+Taijiquan,B5 rotation-invariant,0.53,0.53,0.53,0.53,0.53,0.53,0.53,–
+Taijiquan,B0c rule program + offset,0.93,0.94,1.01,1.17,1.37,1.58,2.01,"0.0 [0.0, 0.0]"
+Taijiquan,B6 descriptors + ridge,0.53,0.53,0.55,0.63,0.73,0.87,1.11,"0.7 [0.0, 9.0]"
+Taijiquan,B3 canonical yaw,0.71,0.71,0.72,0.73,0.75,0.78,0.85,"0.0 [0.0, 0.0]"
+Taijiquan,Ours,0.57,0.57,0.57,0.57,0.58,0.58,0.60,"0.0 [0.0, 0.0]"
+Taijiquan,Ours + tilt augmentation,0.56,0.56,0.56,0.56,0.56,0.57,0.58,"0.0 [0.0, 0.0]"
+Karate,B5 rotation-invariant,0.37,0.37,0.37,0.37,0.37,0.37,0.37,–
+Karate,B0c rule program + offset,0.34,0.35,0.40,0.56,0.74,0.94,1.35,"3.1 [0.0, 5.1]"
+Karate,B6 descriptors + ridge,0.24,0.26,0.33,0.51,0.72,0.93,1.30,"6.0 [5.2, 7.0]"
+Karate,B3 canonical yaw,0.27,0.28,0.34,0.50,0.67,0.81,1.05,"5.7 [4.9, 6.5]"
+Karate,Ours,0.26,0.26,0.28,0.34,0.42,0.50,0.67,"11.6 [10.2, 13.1]"
